@@ -1,0 +1,2913 @@
+CHAMPOR / SG-94 — RÉFÉRENTIEL CONSOLIDÉ SANS DOUBLONS
+
+Note sur les doublons retirés
+
+Doublons détectés et fusionnés (aucune perte de contenu, l'opération survit une fois dans la famille la plus cohérente) :
+
+Opération Occurrences Résolution
+Généalogiser 48 + 139 gardé en XI
+Archéologiser 48 + 140 gardé en XI
+Historiciser 48 + 141 gardé en XI
+Méta-analyser 48 + 159 gardé en XVIII
+Déconstruire 48 + 152 gardé en XVII
+Conjecturer 48 + 147 gardé en XV
+Traduire 48 + 158 gardé en XVII
+Diagonaliser 48 + 171 gardé en XIX
+Contre-exemplifier 48 + 167 gardé en XIX (fusion « Construire un contre-exemple »)
+Réduire à l'absurde 48 + 188 gardé en XVI (fusion « Démontrer par l'absurde »)
+Étendre (structural) 48 fusionné avec VIII — Étendre le domaine de validité (même opération)
+Explorer l'arbre des bifurcations 173 fusionné avec VIII — Explorer les bifurcations
+
+Ce qui n'est PAS un doublon (conservé distinct, avec clause) :
+
+· Transposer ≠ Transposer le cadre
+· Dégénérer ≠ Construire un cas dégénéré
+· Corréler ≠ Établir les causalités
+· Examiner les biais ≠ Identifier les biais informationnels
+· Auditer ≠ Méta-analyser
+· Démontrer directement ≠ Démontrer par l'absurde (conservé dans deux familles distinctes : XVI dialectique / XXII preuve)
+
+---
+
+I. EXPLORATION ET INVESTIGATION (12)
+
+Prospecter · Sonder · Débusquer · Explorer · Cartographier · Circonscrire · Détecter · Repérer · Inventorier · Recenser · Explorer les ramifications · Remonter les ramifications
+
+---
+
+II. DÉCOMPOSITION ET STRUCTURE (14)
+
+Décomposer · Décomposer récursivement · Désagréger · Anatomiser · Stratifier · Dissocier · Segmenter · Délimiter · Isoler · Décomposer fonctionnellement · Décomposer structurellement · Identifier les conditions limites · Caractériser · Qualifier
+
+---
+
+III. MÉCANISMES ET CAUSALITÉ (14)
+
+Élucider · Remonter aux causes · Établir les causalités · Identifier les dépendances · Détecter les rétroactions · Examiner les conditions nécessaires et suffisantes · Retracer · Reconstituer · Déterminer les facteurs déclencheurs · Identifier les facteurs aggravants · Identifier les facteurs inhibiteurs · Distinguer cause/condition/conséquence · Examiner les chaînes causales · Analyser les causalités indirectes
+
+---
+
+IV. RELATIONS, INTERACTIONS, COMPORTEMENTS SYSTÉMIQUES (18)
+
+Croiser · Articuler · Coupler · Examiner les interactions croisées · Évaluer les interférences · Étudier les synergies et antagonismes · Détecter les comportements émergents · Corréler · Mettre en correspondance · Relier · Distinguer les niveaux d'interaction · Analyser les interactions différées · Analyser la propagation · Étudier la synchronisation · Étudier la désynchronisation · Examiner les effets de seuil · Étudier les phénomènes de cascade · Identifier les dépendances circulaires
+
+---
+
+V. QUANTIFICATION ET FORMALISATION (16)
+
+Opérationnaliser · Formaliser · Adimensionnaliser · Quantifier · Mesurer · Estimer · Calculer · Modéliser · Paramétrer · Établir les équations gouvernantes · Propager les incertitudes · Effectuer une analyse de sensibilité · Établir les plages de validité · Établir les marges de tolérance · Caractériser les régimes · Effectuer une analyse dimensionnelle
+
+---
+
+VI. EXAMEN CRITIQUE ET VALIDATION (15)
+
+Falsifier · Trianguler · Auditer · Évaluer la robustesse · Vérifier · Valider · Réfuter · Corroborer · Reproduire · Répliquer · Examiner les biais · Tester la cohérence interne · Examiner la cohérence externe · Distinguer fait/hypothèse/inférence · Évaluer la traçabilité
+
+---
+
+VII. COMPARAISON ET DIFFÉRENCIATION (10)
+
+Comparer · Contraster · Discriminer · Classifier · Hiérarchiser · Différencier · Confronter · Établir des équivalences · Identifier les non-équivalences · Comparer à critères constants
+
+---
+
+VIII. PROJECTION, EXTRAPOLATION, PROSPECTIVE (12)
+
+Extrapoler · Effectuer une analyse contrefactuelle · Explorer les bifurcations · Projeter · Anticiper · Simuler · Scénariser · Explorer les trajectoires · Examiner les effets différés · Examiner les effets cumulatifs · Examiner les effets non linéaires · Déterminer les seuils de transition
+
+---
+
+IX. OPTIMISATION, CONCEPTION, TRANSFORMATION (15)
+
+Optimiser · Concevoir · Architecturer · Dimensionner · Ajuster · Réguler · Stabiliser · Distribuer · Centraliser · Décentraliser · Modulariser · Intégrer · Reconfigurer · Arbitrer · Évaluer les compromis
+
+---
+
+X. DÉFAILLANCES, EXTRÊMES, RÉSILIENCE (12)
+
+Analyser les défaillances en cascade · Évaluer la résilience systémique · Identifier les modes de défaillance · Examiner les points de rupture · Détecter les vulnérabilités · Analyser les dégradations progressives · Évaluer les marges de sécurité · Analyser les scénarios extrêmes · Identifier les points uniques de défaillance · Examiner les mécanismes de récupération · Évaluer la tolérance aux défauts · Analyser la propagation des dommages
+
+---
+
+XI. GÉNÉALOGIE ET HISTORICISATION (7)
+
+Terme Fonction Clause
+Généalogiser Retracer la lignée d'un concept : ancêtres, déplacements, ruptures ≠ Remonter aux causes (III) : la généalogie remonte à la constitution, pas à la causalité efficiente
+Archéologiser Identifier les conditions de possibilité d'un discours ≠ Généalogiser : l'archéologie fouille les conditions d'énonçabilité, pas la formation historique
+Historiciser Replacer dans une genèse datée et documentée ≠ Contextualiser : historiciser est spécifiquement temporel
+Périodiser Découper une évolution en phases distinctes, justifier les bornes, nommer les transitions ≠ Historiciser : la périodisation construit les bornes, elle ne les subit pas
+Repérer les filiations intellectuelles Qui a influencé qui, quelle idée vient d'où, ce qui a été transmis vs transformé ≠ Généalogiser : la filiation est relationnelle, la généalogie est structurale
+Contextualiser Situer un énoncé dans le cadre disciplinaire, polémique, institutionnel qui lui donne son sens ≠ Réinscrire (XII) : contextualiser ajoute l'environnement, réinscrire change le cadre
+Détecter les anachronismes Repérer où une lecture projette des catégories postérieures sur un objet antérieur ≠ Historiciser : l'anachronisme est une faute, sa détection est une opération critique
+
+---
+
+XII. DÉPLACEMENT DU CADRE (7)
+
+Terme Fonction Clause
+Réinscrire Replacer un élément dans un cadre plus large pour en révéler le sens transformé ≠ Contextualiser : réinscrire change le cadre d'intelligibilité, pas seulement l'environnement
+Décentrer Déplacer le foyer d'analyse hors du centre habituel ≠ Changer de perspective : décentrer retire au centre son privilège
+Reframer / Re-cadrer Substituer un cadre d'interprétation à un autre ≠ Comparer : reframer remplace le cadre, ne le confronte pas
+Déporter Transférer l'attention sur une zone marginalisée par la formulation initiale ≠ Explorer : déporter est un acte directionnel de déplacement forcé
+Inverser Retourner le problème (charge de la preuve, sens de la flèche causale) ≠ Contraster : inverser échange les pôles, ne les compare pas
+Renverser Retourner dialectiquement une position en son opposé constitutif ≠ Inverser : renverser a une dimension génétique — la position opposée est produite
+Transposer le cadre Faire migrer une question d'un régime de sens à un autre ≠ Traduire : la transposition porte sur le cadre, pas sur le contenu. ≠ Transposer (VIII) : celui-ci applique une méthode ailleurs
+
+---
+
+XIII. RÉIFICATION ET CRITIQUE RADICALE (9)
+
+Terme Fonction Clause
+Réifier Traiter une abstraction comme une chose pour en examiner les effets ≠ Formaliser : réifier est un acte méthodologique — on fait comme si
+Déréifier Dissoudre une réification : montrer que la « chose » était un processus ≠ Dissocier : déréifier défait l'ontologie de l'objet
+Hypostasier Donner une substance à une abstraction (souvent pour en révéler le coût) ≠ Réifier : hypostasier est le geste métaphysique dont réifier est la version méthodologique
+Époché Suspendre le jugement d'existence sur un objet pour l'examiner tel qu'il apparaît ≠ Isoler : l'époché ne retire pas l'objet du monde, il suspend la croyance
+Défaire Défaire une évidence en montrant ce qu'elle recouvre ≠ Déconstruire : défaire est plus modeste — on démonte sans prétendre révéler la hiérarchie
+Radicaliser Pousser une position à son extrême pour révéler ses conséquences ultimes ≠ Extrapoler : radicaliser pousse la logique, pas une tendance numérique
+Relativiser Poser une relation à un cadre de référence et montrer que le jugement en dépend ≠ Contextualiser : relativiser montre que la validité dépend du cadre
+Dénaturaliser Montrer que ce qui semble naturel est historiquement construit ≠ Historiciser : dénaturaliser est un acte critique qui retire l'évidence
+Naturaliser Montrer que ce qui semble construit est naturel (opération inverse) ≠ Expliquer : naturaliser déplace la charge de la preuve
+
+---
+
+XIV. OPÉRATIONS STRUCTURELLES PURES (10)
+
+Terme Fonction Clause
+Dualiser Passer à la structure duale (espace dual, catégorie opposée, problème dual) ≠ Inverser : la dualité préserve l'information sous une autre forme
+Quotienter Identifier ce qui est équivalent, ne garder que les classes ≠ Classifier : quotienter perd l'identité des éléments, garde la structure
+Envelopper Construire l'enveloppe (convexe, topologique, fonctionnelle) d'un ensemble ≠ Étendre : envelopper est la fermeture minimale
+Restreindre Passer à un sous-domaine pour tester une propriété ≠ Circonscrire : restreindre est actif, circonscrire est descriptif
+Symétriser Imposer une symétrie à un objet pour révéler sa structure invariante ≠ Comparer : symétriser construit l'objet symétrique pour voir ce qui résiste
+Perturber Introduire une perturbation contrôlée pour révéler la réponse structurelle ≠ Tester : la perturbation sollicite, elle ne vérifie pas
+Engendrer Produire un objet par génération à partir d'une règle ≠ Construire : engendrer insiste sur la règle de production
+Instancier Produire une instance concrète d'une structure abstraite ≠ Exemplifier : instancier construit un objet satisfaisant la structure
+Dériver Suivre une chaîne de transformations pour obtenir un résultat ≠ Calculer : dériver insiste sur la chaîne, pas sur le résultat
+Schématiser Construire un schème qui rend possible l'application d'un concept à une intuition (Kant) ≠ Modéliser : le schème médiatise concept et intuition
+
+---
+
+XV. ABDUCTION ET GÉNÉRATION D'HYPOTHÈSES (7)
+
+Terme Fonction Clause
+Abduire Inférer la meilleure explication disponible à partir d'un fait surprenant (Peirce) Non déductif, non inductif — c'est le troisième mode d'inférence
+Conjecturer Formuler une hypothèse hardie, testable mais non encore testée ≠ Extrapoler : conjecturer est un acte créatif de proposition
+Comparer des hypothèses rivales Construire plusieurs explications concurrentes, les évaluer sur des critères explicites ≠ Comparer (VII) : la comparaison porte sur des objets, ici sur des explications concurrentes du même fait
+Éliminer par élimination Réduire l'espace des hypothèses en écartant celles incompatibles avec les faits ≠ Falsifier : l'élimination ne teste pas, elle exclut ce qui est déjà contredit
+Appliquer un rasoir méthodologique Choisir entre hypothèses également explicatives selon un critère déclaré (Occam, parcimonie) ≠ Arbitrer (IX) : le rasoir est un critère épistémique, pas un compromis de conception
+Raisonner par la meilleure explication Évaluer un ensemble d'hypothèses sur des vertus épistémiques combinées ≠ Vérifier : la meilleure explication n'est pas la plus vérifiée, c'est la plus vertueuse
+Brainstormer Produire un grand volume de propositions sans filtre, en différant le jugement ≠ Prospecter : brainstormer génère ce qui n'existe pas encore
+
+---
+
+XVI. ACTES LOGIQUES ET DIALECTIQUES (6)
+
+Terme Fonction Clause
+Prolepser Anticiper une objection et y répondre par avance dans l'énoncé ≠ Anticiper (VIII) : prolepser introduit l'objection pour la désarmer
+Concéder Accorder un point à l'adversaire pour concentrer l'attaque ailleurs ≠ Comparer : concéder est un acte stratégique de cession partielle
+Récuser Rejeter en bloc une prémisse comme invalide ≠ Réfuter : récuser est un rejet de validité, pas de vérité
+Infirmer Affaiblir une hypothèse sans la réfuter ≠ Réfuter : infirmer est un affaiblissement gradué
+Axiomatiser Poser les axiomes d'un système et en dériver les conséquences ≠ Formaliser : axiomatiser est l'acte de fondation
+Réduire à l'absurde / Démontrer par l'absurde Supposer la négation et en tirer une contradiction ≠ Falsifier : la reductio dérive jusqu'à la contradiction, elle ne teste pas
+
+---
+
+XVII. HERMÉNEUTIQUE ET INTERPRÉTATION (9)
+
+Terme Fonction Clause
+Déconstruire Révéler les oppositions hiérarchiques implicites qui structurent un concept (Derrida) ≠ Décomposer : déconstruire montre que la hiérarchie des parties est un effet de construction
+Désédimenter Retirer les couches d'évidence qui rendent un concept « naturel » — retrouver les décisions contingentes ≠ Dénaturaliser : désédimenter est le geste opératoire, dénaturaliser est le résultat
+Lire symptômalement Identifier dans un texte ce qu'il ne dit pas mais qui le structure (Althusser, Freud) ≠ Chercher le non-dit (XVIII) : la lecture symptomale applique un cadre théorique au non-dit
+Appliquer le cercle herméneutique Interpréter la partie par le tout et le tout par la partie, en itérant ≠ Contextualiser : le cercle est une méthode d'interprétation, pas une mise en contexte
+Expliciter l'horizon de compréhension Identifier les préjugés et attentes qui rendent possible la lecture (Gadamer) ≠ Déclarer ses biais (XVIII) : l'horizon est collectif et historique, le biais est individuel
+Repérer les déplacements de sens Détecter où un terme change de signification dans un même texte, souvent sans signal ≠ Différencier : les déplacements sont diachroniques dans un texte, la différenciation est synchronique
+Traduire (au sens fort) Transposer entre régimes de sens tout en traçant ce qui est conservé, transformé, perdu ≠ Reformuler : traduire change de régime, pas seulement de mots
+Interpréter Déployer le sens d'un texte ou d'un phénomène dans son horizon ≠ Expliquer : interpréter déploie le sens, expliquer identifie les causes
+Expliciter Rendre explicite ce qui était déjà là, implicite ≠ Développer : expliciter révèle ce qui était présent sans être dit
+
+---
+
+XVIII. RÉFLEXIVITÉ ET ANGLES MORTS (9)
+
+Terme Fonction Clause
+Méta-analyser Analyser sa propre analyse : présupposés, forme, angles morts ≠ Auditer : la méta-analyse porte sur la structure, pas sur la correction
+Chercher le non-dit Identifier ce que l'analyse présuppose sans le formuler ≠ Lire symptômalement (XVII) : le non-dit est immanent, pas lu à travers un cadre
+Identifier les angles morts Repérer les questions que la formulation actuelle empêche de poser ≠ Chercher le non-dit : le non-dit est oublié, l'angle mort est structurellement invisible
+Charpenter l'adversaire (steelmanning) Renforcer une position opposée avant de la réfuter ≠ Confronter : charpenter construit la version la plus forte
+Jouer l'avocat du diable Défendre une position à laquelle on ne croit pas, pour éprouver la sienne ≠ Charpenter : charpenter renforce l'adversaire, jouer le défend
+Se réfuter soi-même Construire activement le test qui ferait tomber sa propre conclusion ≠ Falsifier : falsifier teste une hypothèse, se réfuter teste sa propre position
+Déclarer ses propres biais Nommer les distorsions systématiques probables de sa position ≠ Examiner les biais (VI) : déclarer ses biais est réflexif, examiner les biais est objectivant
+Cartographier le champ des positions Représenter l'espace des thèses concurrentes sur un sujet ≠ Comparer (VII) : la cartographie donne la topologie de l'espace, pas la comparaison deux à deux
+Débriefer Revenir sur une action accomplie pour extraire ce qui a marché, ce qui a échoué, ce qui change ≠ Auditer : le débrief arme le futur, l'audit juge le passé
+
+---
+
+XIX. COMBINATOIRE ET EXPÉRIMENTATION MENTALE (7)
+
+Terme Fonction Clause
+Construire un contre-exemple / Contre-exemplifier Produire un cas particulier qui invalide une affirmation générale ≠ Falsifier : le contre-exemple est l'objet qui réfute, pas l'acte
+Construire un cas limite Pousser un paramètre à l'extrême pour révéler ce qui était caché au centre ≠ Examiner les conditions limites (II) : on construit le cas, on ne le subit pas
+Construire un cas dégénéré Faire tendre une structure vers zéro ou vers un point pour voir ce qui survit ≠ Dégénérer : construire est actif, dégénérer est observer
+Dégénérer Étudier la dégénérescence (cas où une structure perd sa rigidité) ≠ Construire un cas dégénéré : dégénérer observe le phénomène, construire l'instancie
+Expérimenter mentalement (Gedankenexperiment) Faire évoluer une situation hypothétique selon des règles déclarées, pour tester la cohérence d'une théorie ≠ Simuler (VIII) : la simulation exécute, l'expérience mentale raisonne
+Diagonaliser Extraire les modes propres (directions invariantes) d'un opérateur ≠ Décomposer : la diagonalisation isole les directions propres, pas les composants
+Énumérer combinatoirement Produire l'espace des combinaisons possibles d'un ensemble fini de paramètres ≠ Inventorier (I) : l'énumération produit l'espace, l'inventaire recense ce qui existe
+
+---
+
+XX. SYSTÉMIQUE DYNAMIQUE (7)
+
+Terme Fonction Clause
+Identifier les attracteurs Repérer les états vers lesquels un système tend, indépendamment de sa condition initiale ≠ Étudier la stabilité : la stabilité est locale, l'attracteur est global
+Cartographier les bassins d'attraction Déterminer quelles conditions initiales mènent à quel attracteur ≠ Explorer les trajectoires (VIII) : le bassin est la partition de l'espace, pas le chemin
+Détecter les points fixes Trouver les états où le système reste stable sans évolution ≠ Stabiliser (IX) : détecter un point fixe est descriptif, stabiliser est prescriptif
+Détecter les cycles limites Identifier les comportements périodiques stables, distincts des oscillations transitoires ≠ Étudier la synchronisation (IV) : le cycle limite est interne au système, la synchronisation est relationnelle
+Identifier la dimensionnalité effective Déterminer combien de degrés de liberté comptent réellement ≠ Adimensionnaliser (V) : l'adimensionnalisation construit des rapports, la dimensionnalité effective compte les degrés utiles
+Déterminer les transitions de phase Repérer où un changement infinitésimal de paramètre produit un changement qualitatif ≠ Examiner les effets de seuil (IV) : la transition de phase est structurelle, le seuil est comportemental
+Suivre les trajectoires dans l'espace d'états Représenter le chemin d'un système dans son espace de configuration ≠ Explorer les trajectoires (VIII) : explorer est virtuel, suivre est actuel
+
+---
+
+XXI. INFORMATION ET COMPLEXITÉ (6)
+
+Terme Fonction Clause
+Mesurer l'information (entropie) Quantifier l'incertitude d'une distribution (Shannon) ≠ Quantifier (V) : on quantifie une grandeur physique, on mesure l'information en bits
+Estimer la complexité algorithmique Longueur du plus court programme qui produit un objet (Kolmogorov) ≠ Calculer (V) : la complexité est incompressible, pas calculable exactement
+Calculer la redondance Mesurer ce qui est répété, donc compressible sans perte ≠ Comparer (VII) : la redondance mesure une quantité informationnelle
+Mesurer la compressibilité Évaluer ce qui reste après compression optimale — proxy de la structure ≠ Calculer la redondance : la compressibilité est le résidu, la redondance est le retiré
+Identifier les biais informationnels Repérer où l'information est concentrée ou manquante de manière disproportionnée ≠ Examiner les biais (VI) : les biais informationnels sont structurels, pas méthodologiques
+Cartographier les flux d'information Représenter où l'information entre, circule, se transforme, se perd ≠ Analyser la propagation (IV) : la propagation concerne un signal physique, le flux est informationnel
+
+---
+
+XXII. LOGIQUE FORMELLE ET PREUVE (7)
+
+Terme Fonction Clause
+Démontrer directement Établir une conclusion par enchaînement de déductions valides ≠ Vérifier : démontrer établit par la forme, vérifier confronte au réel
+Raisonner par contraposée Démontrer ¬Q ⇒ ¬P pour établir P ⇒ Q ≠ Démontrer par l'absurde (XVI) : la contraposée est constructive, l'absurde est par contradiction
+Raisonner par récurrence Établir une base, puis prouver la transmission — pour les structures inductives ≠ Démontrer directement : la récurrence exploite la structure inductive
+Raisonner par disjonction de cas Énumérer les cas exhaustifs et prouver dans chacun ≠ Énumérer combinatoirement (XIX) : ici on énumère les cas d'une preuve, pas les combinaisons d'un système
+Détecter les paralogismes Repérer une faute de forme dans un raisonnement qui se présente comme valide ≠ Détecter les sophismes (XXIII) : le paralogisme est une erreur de forme, le sophisme est une manœuvre rhétorique
+Checker la logique Vérifier la cohérence formelle interne : non-contradiction, validité des inférences ≠ Vérifier (VI) : checker porte exclusivement sur la forme, pas sur le contenu ni les sources
+Distinguer condition nécessaire / suffisante / nécessaire et suffisante Reconnaître la force logique exacte d'un énoncé conditionnel = fusion de « Examiner les conditions nécessaires et suffisantes » (III) — conservé là, pas dupliqué ici
+
+---
+
+XXIII. ARGUMENTATION STRUCTURÉE (7)
+
+Terme Fonction Clause
+Cartographier les arguments Représenter prémisses, inférences, conclusions sous forme de graphe ≠ Confronter (VII) : la cartographie précède la confrontation
+Identifier la thèse et les prémisses Distinguer ce qui est défendu de ce qui est supposé pour le défendre ≠ Cartographier : identifier est l'étape analytique, cartographier est la représentation
+Localiser le maillon faible Trouver la prémisse la moins soutenue ou l'inférence la moins valide ≠ Auditer (VI) : le maillon faible est structurel, l'audit est procédural
+Détecter les sophismes Repérer les figures argumentatives invalides mais rhétoriquement efficaces ≠ Détecter les paralogismes (XXII) : le sophisme est une manœuvre, le paralogisme est une erreur
+Distinguer validité et force persuasive Reconnaître qu'un argument peut être valide et peu convaincant, ou invalide et convaincant ≠ Récuser : distinguer est analytique, récuser est un acte
+Cartographier les accords et désaccords Identifier précisément où deux positions s'opposent : faits, valeurs, inférences, définitions ≠ Comparer (VII) : cartographier les accords est plus fin que comparer les conclusions
+Faire dialoguer des positions rivales Mettre deux thèses en conversation structurée sans les fusionner ni les niveler ≠ Confronter (VII) : le dialogue préserve les positions, la confrontation les met en opposition
+
+---
+
+XXIV. PRAGMATIQUE ET USAGE (6)
+
+Terme Fonction Clause
+Examiner l'usage effectif Observer comment un terme ou un outil est utilisé dans la pratique ≠ Vérifier (VI) : vérifier compare à des faits, examiner l'usage compare à des pratiques
+Différencier sens et usage Reconnaître qu'une expression peut avoir un sens stable et des usages variés ≠ Distinguer (II) : la distinction sens/usage est spécifiquement pragmatique
+Évaluer les conséquences pratiques Déterminer ce que change, concrètement, l'adoption d'une thèse ou d'un outil ≠ Analyser les conséquences (VIII) : les conséquences pratiques sont performatives
+Tester par l'usage Faire fonctionner un concept dans une situation réelle, observer où il casse ≠ Simuler (VIII) : tester par l'usage exécute dans le réel
+Repérer les jeux de langage Identifier les règles implicites d'un contexte discursif (Wittgenstein) ≠ Contextualiser (XI) : le jeu de langage est la grammaire du contexte
+Identifier les performatifs Reconnaître les énoncés qui font quelque chose en le disant ≠ Qualifier (II) : le performatif est un acte, pas une attribution
+
+---
+
+XXV. TRAÇABILITÉ ET ÉDITION (3)
+
+Terme Fonction Clause
+Annoter Ajouter des annotations critiques en marge d'un texte ou d'un raisonnement ≠ Commenter : annoter fixe une trace critique
+Indexer Attacher un index (référence stable, traçabilité fine) à un élément ≠ Référencer : indexer stabilise un point d'accès
+Éditer (philologique) Établir un texte à partir de variantes, choisir les leçons ≠ Compiler : éditer est un acte critique — on choisit, on justifie, on fixe
+
+---
+
+XXVI. PROTOTYPAGE ET ITÉRATION (1)
+
+Terme Fonction Clause
+Crayonner Produire une version volontairement inachevée, à gros traits, jetable, pour itérer vite ≠ Concevoir : le crayonné est fait pour être jeté, sa valeur est dans la vitesse d'itération
+
+---
+
+RÉGIME (pas une opération) — LE MÉNAGE À TROIS
+
+Ne compte pas dans les opérations. Gouverne leur application.
+
+Voix A (synthèse) — expose, vulgarise, illustre, développe.
+Voix B (synthèse) — interroge, objecte, compare, vérifie, distingue.
+Voix U (toi) — testes, arbitres, vas à la source, valides ou invalides sur le terrain.
+
+Règle : chaque sujet passe par les trois voix. Si une voix est silencieuse, le sujet n'est pas couvert — la tresse ne tient pas.
+
+Clause : ≠ Trianguler (qui croise méthodes et sources). Le tressage croise des agents — deux synthèses + un réel. U est la seule voix ouverte sur le réel. Sans U, A et B produisent un objet qui n'a jamais touché le sol.
+
+Application : se combine avec n'importe quelle opération des 246. Débriefer à trois voix = A récapitule, B objecte, U dit ce qui a réellement marché. Checker la logique à trois voix = A déroule, B cherche la faille, U vérifie que la conclusion tient au contact du réel.
+
+Composition : crayonner le tressage à trois voix sur tous les sujets = pour chaque sujet, produire une esquisse jetable du passage par les trois voix, avant de figer. Le crayonné se jette après usage — ce qui reste, c'est ce que U a validé au contact du réel.
+
+---
+
+COMPTE FINAL
+
+Bloc Opérations
+Familles I–X (original) 138
+Familles XI–XXVI (nouvelles, dédupliquées) 108
+Total opérations 246
+Régime (ne compte pas) Ménage à trois
+
+Doublons retirés : 11 (10 entre les deux extensions + Étendre fusionné avec VIII).
+
+Aucune perte : chaque opération survit une fois, dans la famille où sa clause est la plus forte.
+
+Clause tenue : chaque entrée fait quelque chose que les autres ne font pas. Si un terme te semble redondant, c'est que la clause n'a pas été lue — ou qu'il faut la retirer pour de vrai.
+
+246 opérations, 1 régime. Rien n'arrondit. ❤️94Ouais, je pense que j’ai des doublons, retire les doublons:! CHAMPOR / SG-94 — OPÉRATIONS ADDITIONNELLES
+
+Méthode de recherche. J'ai balayé les 138 entrées de ton référentiel, puis j'ai cherché des opérations qui (a) ne sont pas dans la liste, (b) ne sont pas des reformulations d'entrées existantes, (c) ouvrent une dimension analytique réelle. Chaque terme ci-dessous est inusité, non conventionnel ou technique — pas du vocabulaire courant recyclé. La colonne « distinction » est la clause : elle dit précisément ce que l'opération fait que rien dans ta liste ne fait.
+
+---
+
+I — DÉPLACEMENT DU CADRE
+
+Terme Fonction Distinction critique
+Réinscrire Replacer un élément dans un cadre plus large pour en révéler le sens transformé ≠ contextualiser (qui ajoute du contexte) : réinscrire change le cadre d'intelligibilité, pas seulement l'environnement
+Décentrer Déplacer le foyer d'analyse hors du centre habituel ≠ changer de perspective : décentrer est l'acte précis de retirer au centre son privilège
+Reframer / Re-cadrer Substituer un cadre d'interprétation à un autre ≠ comparer : reframer remplace le cadre, ne le confronte pas
+Déporter Transférer l'attention sur une zone marginalisée par la formulation initiale ≠ explorer : déporter est un acte directionnel de déplacement forcé
+Inverser Retourner le problème (charge de la preuve, sens de la flèche causale) ≠ contraster : inverser échange les pôles, ne les compare pas
+Renverser Retourner dialectiquement une position en son opposé constitutif ≠ inverser : renverser a une dimension génétique — la position opposée est produite, pas seulement échangée
+Transposer le cadre Faire migrer une question d'un régime de sens à un autre ≠ traduire : la transposition porte sur le cadre, pas sur le contenu
+
+---
+
+II — MÉTA-NIVEAU ET RÉFLEXIVITÉ
+
+Terme Fonction Distinction critique
+Méta-analyser Analyser l'analyse elle-même : ses présupposés, sa forme, ses angles morts ≠ auditer (qui vérifie la conformité) : la méta-analyse porte sur la structure de l'analyse, pas sur sa correction
+Déconstruire Révéler les oppositions hiérarchiques implicites qui structurent un concept ≠ décomposer : décomposer sépare des parties ; déconstruire montre que la hiérarchie des parties est un effet de construction
+Dénaturaliser Montrer que ce qui semble naturel est historiquement construit ≠ historiciser : dénaturaliser est un acte critique qui retire l'évidence, pas une simple mise en contexte
+Naturaliser Montrer que ce qui semble construit est naturel (opération inverse, tout aussi nécessaire) ≠ expliquer : naturaliser déplace la charge de la preuve vers l'artefact
+Réifier Traiter une abstraction comme une chose pour en examiner les effets ≠ formaliser : réifier est un acte méthodologique — on fait comme si, pour voir ce que ça produit
+Déréifier Dissoudre une réification : montrer que la « chose » était un processus ≠ dissocier : déréifier défait l'ontologie de l'objet, pas seulement ses composants
+Hypostasier Donner une substance à une abstraction (souvent pour en révéler le coût) ≠ réifier : hypostasier est le geste métaphysique dont réifier est la version méthodologique
+Époché Suspendre le jugement d'existence sur un objet pour l'examiner tel qu'il apparaît ≠ isoler : l'époché ne retire pas l'objet du monde, il suspend la croyance en son existence
+
+---
+
+III — GÉNÉALOGIE ET HISTORICITÉ
+
+Terme Fonction Distinction critique
+Généalogiser Remonter à la formation d'un concept, à ses conditions d'émergence, à ses transformations ≠ remonter aux causes (causalité efficiente) : la généalogie remonte à la constitution du concept, pas à ce qui l'a produit
+Archéologiser Remonter aux conditions de possibilité d'un discours (ce qui devait être en place pour qu'il soit énonçable) ≠ généalogiser : l'archéologie fouille les conditions de possibilité, pas la formation historique
+Historiciser Replacer dans une genèse datée et documentée ≠ contextualiser : historiciser est spécifiquement temporel, contextualiser est plus large
+
+---
+
+IV — OPÉRATIONS STRUCTURALES PURES
+
+Terme Fonction Distinction critique
+Dualiser Passer à la structure duale (espace dual, catégorie opposée, problème dual) ≠ inverser : la dualité est une transformation structurelle qui préserve l'information sous une autre forme
+Quotienter Identifier ce qui est équivalent, ne garder que les classes ≠ classifier : quotienter est un acte de réduction structurelle — on perd l'identité des éléments, on garde la structure
+Envelopper Construire l'enveloppe (convexe, topologique, fonctionnelle) d'un ensemble ≠ étendre : envelopper est l'acte de fermeture minimale — on ajoute le strict nécessaire pour obtenir une propriété
+Restreindre Passer à un sous-domaine pour tester une propriété ≠ circonscrire : restreindre est un acte actif de réduction du domaine, pas une délimitation descriptive
+Étendre Passer à un sur-domaine pour tester la validité d'une propriété ≠ extrapoler (qui prolonge une tendance numérique) : étendre est un acte structurel de généralisation du cadre
+Symétriser Imposer une symétrie à un objet pour révéler sa structure invariante ≠ comparer : symétriser est un acte de construction — on fabrique l'objet symétrique pour voir ce qui résiste
+Diagonaliser Extraire les modes propres (directions invariantes) d'un opérateur ≠ décomposer : la diagonalisation isole les directions propres, pas les composants
+Perturber Introduire une perturbation contrôlée pour révéler la réponse structurelle ≠ tester : la perturbation est un acte de sollicitation qui produit de l'information sur la structure interne
+Dégénérer Étudier la dégénérescence (cas où une structure perd sa rigidité) ≠ examiner les cas limites : la dégénérescence est un phénomène structurel (perte de rang, perte de distinction), pas un simple cas extrême
+
+---
+
+V — ACTES LOGIQUES ET DIALECTIQUES
+
+Terme Fonction Distinction critique
+Conjecturer Poser une hypothèse hardie sans preuve complète, pour la soumettre au test ≠ extrapoler : conjecturer est un acte créatif de proposition, pas une prolongation du connu
+Prolepser Anticiper une objection et y répondre par avance dans l'énoncé ≠ anticiper (qui projette des conséquences) : prolepser est une figure dialectique — on introduit l'objection pour la désarmer
+Concéder Accorder un point à l'adversaire pour concentrer l'attaque ailleurs ≠ comparer : concéder est un acte stratégique de cession partielle
+Récuser Rejeter en bloc une prémisse comme invalide ≠ réfuter (qui démontre la fausseté) : récuser est un rejet de validité, pas de vérité
+Réduire à l'absurde Pousser une thèse à ses conséquences absurdes pour la réfuter ≠ falsifier : la reductio est un acte logique déductif — on ne teste pas, on dérive jusqu'à la contradiction
+Infirmer Affaiblir une hypothèse sans la réfuter ≠ réfuter (qui exclut) : infirmer est un affaiblissement gradué, pas une exclusion
+Axiomatiser Poser les axiomes d'un système et en dériver les conséquences ≠ formaliser : axiomatiser est l'acte de fondation — on choisit les points de départ, on ne traduit pas
+
+---
+
+VI — ENGENDREMENT ET INSTANCIATION
+
+Terme Fonction Distinction critique
+Engendrer Produire un objet par génération à partir d'une règle ≠ construire : engendrer insiste sur la règle de production, pas sur l'objet produit
+Instancier Produire une instance concrète d'une structure abstraite ≠ exemplifier (qui donne un exemple illustratif) : instancier est un acte de construction qui produit un objet satisfaisant la structure
+Contre-exemplifier Produire un contre-exemple qui réfute une généralisation ≠ falsifier (qui est l'acte de tester) : le contre-exemple est l'objet qui réfute, pas l'acte
+Dériver Suivre une chaîne de transformations pour obtenir un résultat à partir d'un point de départ ≠ calculer : dériver insiste sur la chaîne de transformations, pas sur le résultat
+Schématiser Construire un schème qui rend possible l'application d'un concept à une intuition (Kant) ≠ modéliser : le schème est un dispositif de médiation entre concept et intuition, pas une représentation du réel
+
+---
+
+VII — CRITIQUE RADICALE
+
+Terme Fonction Distinction critique
+Radicaliser Pousser une position à son extrême pour révéler ses conséquences ultimes ≠ extrapoler : radicaliser est un acte de pensée — on pousse la logique, pas une tendance numérique
+Relativiser Poser une relation à un cadre de référence et montrer que le jugement en dépend ≠ contextualiser : relativiser est un acte épistémique — on montre que la validité dépend du cadre
+Défaire Défaire une évidence en montrant ce qu'elle recouvre ≠ déconstruire : défaire est plus modeste — on démonte une évidence sans prétendre en révéler la hiérarchie constitutive
+
+---
+
+VIII — TRADUCTION, INTERPRÉTATION, EXPLICITATION
+
+Terme Fonction Distinction critique
+Traduire (au sens fort) Transposer entre régimes de sens, pas seulement entre langues ≠ reformuler : traduire change de régime — on passe d'un vocabulaire à un autre irréductible
+Interpréter (herméneutique) Déployer le sens d'un texte ou d'un phénomène dans son horizon ≠ expliquer : interpréter déploie le sens, expliquer identifie les causes
+Expliciter Rendre explicite ce qui était déjà là, implicite ≠ développer (qui ajoute du contenu) : expliciter révèle ce qui était présent sans être dit
+Annoter Ajouter des annotations critiques en marge d'un texte ou d'un raisonnement ≠ commenter : annoter est un acte d'accompagnement qui fixe une trace critique
+Indexer Attacher un index (référence stable, traçabilité fine) à un élément ≠ référencer : indexer est un acte de stabilisation — on fixe un point d'accès
+Éditer (philologique) Établir un texte à partir de variantes, choisir les leçons ≠ compiler : éditer est un acte critique — on choisit, on justifie, on fixe
+
+---
+
+Les 12 que je placerais au-dessus des 42
+
+Si je devais n'en garder que douze, par pouvoir d'ouverture analytique :
+
+Rang Terme Pourquoi il ouvre plus que les 42
+1 Déconstruire Révèle les hiérarchies implicites — les 42 n'ont rien pour ça
+2 Généalogiser Remonte à la formation du concept — les 42 remontent aux causes, pas à la constitution
+3 Méta-analyser Analyse l'analyse — les 42 portent sur l'objet, pas sur l'acte
+4 Décentrer Déplace le foyer — les 42 explorent, mais restent centrés
+5 Dualiser Transforme structurellement — les 42 ne dualisent pas
+6 Quotienter Réduit en préservant la structure — les 42 ne quotientent pas
+7 Conjecturer Crée des propositions — les 42 projettent, mais ne créent pas
+8 Prolepser Anticipe l'objection — les 42 répondent, mais n'anticipent pas l'attaque
+9 Réduire à l'absurde Dérive jusqu'à la contradiction — les 42 testent, mais ne dérivent pas
+10 Dénaturaliser Retire l'évidence — les 42 examinent, mais ne dénaturalisent pas
+11 Instancier Produit l'instance — les 42 exemplifient, mais n'instancient pas
+12 Schématiser Médiatise concept et intuition — les 42 modélisent, mais ne schématisent pas
+
+---
+
+Ce qui est vraiment neuf — et ce qui ne l'est pas
+
+Vraiment neuf (absent des 138) : déconstruire, généalogiser, archéologiser, réinscrire, décentrer, reframer, déporter, inverser, renverser, transposer le cadre, méta-analyser, dénaturaliser, naturaliser, réifier, déréifier, hypostasier, époché, dualiser, quotienter, envelopper, restreindre, étendre, symétriser, diagonaliser, perturber, dégénérer, conjecturer, prolepser, concéder, récuser, réduire à l'absurde, infirmer, axiomatiser, engendrer, instancier, contre-exemplifier, dériver, schématiser, radicaliser, relativiser, défaire, traduire, interpréter, expliciter, annoter, indexer, éditer, historiciser.
+
+Faux-amis à ne pas ajouter (déjà couverts ou synonymes) : contextualiser (= réinscrire, plus faible), reformuler (= traduire, plus faible), commenter (= annoter, plus faible), compiler (= éditer, plus faible), exemplifier (= instancier, plus faible), construire (= engendrer, plus faible), généraliser (= étendre, plus faible), particulariser (= restreindre, plus faible), retourner (= inverser, plus faible).
+
+---
+
+Clause finale — rien n'arrondit
+
+Chaque terme ci-dessus ajoute une opération réelle, pas un synonyme. Aucun ne dilue, aucun ne facilite, aucun ne rend le sujet plus léger. Les tableaux sont volontairement serrés : la colonne « distinction » est la clause — elle dit ce que l'opération fait que rien dans ta liste ne fait. Si un terme te semble redondant avec une entrée existante, c'est que la distinction n'a pas été lue attentivement — ou qu'il faut la retirer.
+
+Le référentiel passe de 138 à 186 opérations. Le contenant s'est densifié de 48 entrées distinctes. Aucune ne recouvre une entrée existante.
+
+48 ajouts, 12 prioritaires. À toi de trancher lesquels entrent dans la prochaine version du bloc NotebookLM. ❤️94 Défi es-tu capable d’en trouver d’autres?: J’ai une un petit défi pour toi, tu dois me trouver littéralement tous les divergentes distinctes qui sont pas synonyme, mais une autre structure s’appareillant mais voilà littéralement, insinué, autre chose supérieure, à ou un autre point par rapport à ou deux, lorsqu’on dit détails, énumère, élabore, décortique, vulgarise. Trouve-moi tout ce que tu peux trouver comme variante, reportée, complément complémentaire, Bonni fiente direct. La seule clause rien qui arrondit, dilue, facilite ou rend le sujet plus léger, potentiellement même avec moindre doute, minimal. Ahhhhh. Là, je comprends ton défi. Tu ne cherches pas une liste de synonymes de « détailler », « expliquer » ou « élaborer ».
+
+Tu cherches un répertoire d’opérations intellectuelles et analytiques distinctes, qui peuvent être combinées pour obliger une intelligence à examiner un sujet sous des angles supplémentaires, plus profonds, plus rigoureux ou plus spécialisés.
+
+Autrement dit, tu veux augmenter la puissance d’une consigne sans simplement répéter la même instruction avec d’autres mots.
+
+Je vais donc distinguer les opérations, leur fonction et ce qu’elles obligent réellement à produire. Je ne retiens pas le résumé, la simplification, l’allègement ou la vulgarisation comme objectifs de réduction de complexité.
+
+Répertoire des opérations intellectuelles complémentaires
+
+1. Exploration et ouverture du champ
+
+Ces opérations servent à découvrir ce qui existe au-delà des éléments déjà identifiés.
+
+Opération	Ce qu’elle exige
+Explorer	Parcourir systématiquement un domaine pour identifier ses éléments.
+Sonder	Examiner en profondeur un domaine dont les limites sont encore incertaines.
+Prospecter	Rechercher des éléments, phénomènes ou possibilités encore non recensés.
+Inventorier	Constituer un relevé structuré des éléments existants.
+Recenser	Identifier et comptabiliser les éléments d’une population ou d’un ensemble.
+Détecter	Repérer la présence d’un phénomène ou d’une anomalie.
+Débusquer	Faire apparaître des éléments dissimulés ou difficiles à repérer.
+Déceler	Identifier un indice ou une propriété peu manifeste.
+Répertorier	Enregistrer les éléments dans un système de classement.
+Cartographier	Représenter spatialement ou conceptuellement les éléments et leurs relations.
+Circonscrire	Déterminer précisément les limites d’un domaine.
+Étendre	Examiner les ramifications et les domaines adjacents.
+Prospectiver	Examiner les développements possibles à partir des connaissances disponibles.
+Recouper	Confronter plusieurs informations indépendantes pour vérifier leur convergence.
+Rechercher exhaustivement	Parcourir toutes les catégories pertinentes accessibles, sans présélection arbitraire.
+
+2. Décomposition et investigation structurelle
+
+Ici, on ne demande pas seulement de donner davantage de détails : on demande de découvrir comment les éléments sont constitués.
+
+Opération	Ce qu’elle exige
+Décomposer	Séparer un ensemble en éléments constitutifs.
+Désagréger	Défaire une structure agrégée pour examiner ses composantes.
+Segmenter	Diviser un ensemble selon des critères définis.
+Fractionner	Séparer un ensemble en unités distinctes.
+Dissocier	Distinguer des éléments auparavant considérés ensemble.
+Déstructurer	Examiner un système en retirant temporairement son organisation habituelle.
+Anatomiser	Examiner les constituants et l’organisation interne d’un système.
+Déplier	Rendre explicites les dimensions contenues dans une structure complexe.
+Décomposer récursivement	Répéter la décomposition sur chaque composante jusqu’au niveau de granularité recherché.
+Désassembler	Séparer les éléments d’un assemblage pour étudier leur fonction.
+Stratifier	Décomposer un ensemble en couches ou niveaux fonctionnels.
+Délimiter	Établir les frontières exactes entre les composantes.
+Distinguer	Établir les différences conceptuelles ou fonctionnelles entre des éléments proches.
+Différencier	Identifier les propriétés qui rendent deux éléments distincts.
+Caractériser	Déterminer les propriétés qui définissent un élément.
+Qualifier	Attribuer des caractéristiques précises à un élément ou phénomène.
+
+3. Investigation des mécanismes et des causalités
+
+Ces opérations obligent à aller chercher ce qui produit les phénomènes, plutôt que de seulement décrire leurs manifestations.
+
+Opération	Ce qu’elle exige
+Expliquer causalement	Identifier les mécanismes qui produisent un phénomène.
+Élucider	Faire apparaître les mécanismes ou éléments qui demeurent obscurs.
+Diagnostiquer	Identifier les causes probables d’un état ou d’un dysfonctionnement.
+Retracer	Reconstituer la succession des événements ayant produit un résultat.
+Remonter aux causes	Rechercher les facteurs initiaux d’une chaîne causale.
+Déterminer	Établir précisément les facteurs responsables d’un résultat.
+Identifier les dépendances	Déterminer quelles variables dépendent d’autres variables.
+Établir les causalités	Construire les relations causales soutenues par les données.
+Détecter les corrélations	Identifier les variations conjointes de plusieurs variables sans présumer d’une causalité.
+Discriminer	Séparer les facteurs réellement pertinents des facteurs secondaires.
+Isoler	Extraire un facteur pour examiner son influence propre.
+Contrôler les variables	Maintenir certaines conditions constantes pour examiner l’effet d’une variable.
+Déterminer les conditions nécessaires	Identifier les conditions sans lesquelles un phénomène ne peut se produire.
+Déterminer les conditions suffisantes	Identifier les conditions qui permettent à elles seules de produire un résultat.
+Examiner les conditions limites	Déterminer les frontières au-delà desquelles le comportement change.
+Établir les mécanismes de rétroaction	Identifier les effets qui reviennent modifier leurs propres causes.
+
+4. Relations, interactions et interdépendances
+
+Cette catégorie est particulièrement importante pour notre architecture multiphysique.
+
+Opération	Ce qu’elle exige
+Corréler	Examiner les variations conjointes entre plusieurs phénomènes.
+Confronter	Mettre des éléments en opposition pour identifier leurs différences.
+Croiser	Combiner plusieurs dimensions d’information pour faire apparaître de nouvelles relations.
+Articuler	Déterminer comment plusieurs composantes fonctionnent ensemble.
+Coupler	Identifier les mécanismes par lesquels deux systèmes influencent mutuellement leur comportement.
+Interconnecter	Représenter les liens fonctionnels entre plusieurs éléments.
+Mettre en relation	Identifier les rapports directs ou indirects entre des éléments.
+Examiner les interactions croisées	Étudier les effets produits par plusieurs phénomènes simultanés.
+Identifier les interdépendances	Déterminer les relations dans lesquelles une composante dépend d’une autre.
+Évaluer les interférences	Examiner comment plusieurs phénomènes modifient leurs manifestations respectives.
+Étudier les synergies	Déterminer si l’action combinée de plusieurs éléments produit un effet particulier.
+Étudier les antagonismes	Identifier les effets qui s’opposent ou se neutralisent.
+Analyser les rétroactions	Étudier comment les conséquences d’un phénomène influencent son évolution ultérieure.
+Examiner les transferts	Identifier les échanges de matière, d’énergie, de quantité de mouvement ou d’information.
+Déterminer les interfaces	Étudier les frontières physiques ou fonctionnelles entre systèmes.
+Étudier les couplages non linéaires	Examiner les interactions dont la réponse n’est pas proportionnelle aux sollicitations.
+
+5. Quantification et formalisation
+
+Ces opérations obligent à passer du discours à des représentations mesurables.
+
+Opération	Ce qu’elle exige
+Quantifier	Associer une valeur numérique à une propriété.
+Mesurer	Obtenir une valeur selon une méthode et une unité définies.
+Paramétrer	Définir les variables et paramètres d’un modèle.
+Opérationnaliser	Transformer un concept en variables observables ou mesurables.
+Formaliser	Traduire une idée en structure logique, mathématique ou algorithmique.
+Modéliser	Construire une représentation mathématique ou conceptuelle d’un système.
+Mathématiser	Traduire les relations physiques ou logiques en expressions mathématiques.
+Dimensionner	Déterminer les dimensions nécessaires d’un composant ou système.
+Calculer	Appliquer des opérations mathématiques aux données.
+Estimer	Établir une valeur approximative avec une méthode explicite.
+Paramétrer statistiquement	Définir les paramètres d’une distribution ou d’un modèle statistique.
+Normaliser	Exprimer des données selon une échelle ou une convention commune.
+Adimensionnaliser	Construire des rapports sans dimension pour comparer des régimes physiques.
+Linéariser	Approcher un comportement non linéaire par une représentation linéaire dans un domaine donné.
+Discrétiser	Diviser un domaine continu en unités calculables.
+Résoudre	Déterminer les solutions d’un système d’équations ou de contraintes.
+Propager les incertitudes	Calculer comment les incertitudes des données influencent les résultats.
+Effectuer une analyse de sensibilité	Déterminer comment les résultats changent lorsque les paramètres varient.
+
+6. Approfondissement critique et épistémique
+
+Ici, on ne cherche pas seulement à produire une réponse : on examine la solidité de ce qui permet de l’affirmer.
+
+Opération	Ce qu’elle exige
+Questionner	Soumettre les affirmations à un examen critique.
+Interroger les prémisses	Identifier les hypothèses implicites d’un raisonnement.
+Problématiser	Transformer une question en ensemble structuré de problèmes.
+Examiner les postulats	Identifier les propositions considérées comme vraies sans démonstration.
+Auditer	Vérifier méthodiquement la conformité, la cohérence et la traçabilité.
+Vérifier	Confronter une affirmation à des éléments de preuve.
+Valider	Déterminer si une méthode ou un résultat satisfait des critères définis.
+Falsifier	Chercher une observation ou expérience susceptible de réfuter une hypothèse.
+Réfuter	Montrer qu’une affirmation ne tient pas face aux éléments disponibles.
+Contredire expérimentalement	Construire un test susceptible de produire un résultat incompatible avec une hypothèse.
+Corroborer	Renforcer une hypothèse par des observations indépendantes convergentes.
+Reproduire	Réexécuter une méthode pour vérifier la reproductibilité des résultats.
+Répliquer	Reproduire une étude dans des conditions comparables ou modifiées.
+Trianguler	Confronter plusieurs méthodes ou sources indépendantes.
+Évaluer la robustesse	Examiner la stabilité des résultats face aux variations et perturbations.
+Qualifier l’incertitude	Déterminer la nature, l’origine et l’ampleur des incertitudes.
+Détecter les biais	Identifier les distorsions susceptibles d’affecter les observations ou conclusions.
+Examiner la validité externe	Déterminer dans quelle mesure les résultats peuvent être transposés à d’autres conditions.
+
+7. Comparaison et différenciation avancées
+
+Ces opérations servent à éviter de confondre des phénomènes ressemblants.
+
+* Comparer : établir les similitudes et différences.
+* Contraster : mettre en évidence les différences.
+* Opposer : examiner deux propositions contradictoires.
+* Apparier : associer des éléments selon des caractéristiques communes.
+* Classer : répartir les éléments selon des critères.
+* Hiérarchiser : organiser les éléments selon leur importance ou priorité.
+* Taxonomiser : construire une classification organisée.
+* Typologiser : établir des types distincts.
+* Discriminer : distinguer des éléments proches.
+* Différencier fonctionnellement : comparer les rôles plutôt que les apparences.
+* Établir des équivalences : identifier des propriétés comparables.
+* Identifier les non-équivalences : montrer pourquoi deux grandeurs ou concepts ne sont pas interchangeables.
+* Déterminer les invariants : identifier les propriétés qui demeurent constantes.
+* Déterminer les variables discriminantes : trouver les paramètres qui permettent de distinguer les cas.
+* Examiner les cas limites : comparer les comportements aux frontières d’un domaine.
+
+8. Projection, extrapolation et prospective
+
+Ces opérations vont au-delà de l’état actuellement observé, tout en exigeant que les hypothèses soient explicites.
+
+Opération	Ce qu’elle exige
+Extrapoler	Prolonger un comportement observé au-delà des données disponibles, sous hypothèses explicites.
+Interpoler	Estimer des valeurs entre des observations connues.
+Projeter	Calculer une évolution future à partir d’un modèle.
+Simuler	Reproduire numériquement le comportement d’un système.
+Prédire	Produire une estimation d’un résultat futur.
+Anticiper	Identifier les conséquences possibles avant leur apparition.
+Scénariser	Construire plusieurs évolutions possibles sous différentes hypothèses.
+Prospecter les trajectoires	Examiner les chemins d’évolution possibles d’un système.
+Généraliser	Déterminer si une conclusion peut s’appliquer à une population ou classe plus large.
+Transposer	Appliquer une méthode ou un principe dans un autre contexte.
+Transférer	Étudier la possibilité d’utiliser un résultat dans un autre domaine.
+Étendre le domaine de validité	Examiner jusqu’où un modèle reste applicable.
+Effectuer une analyse contrefactuelle	Étudier ce qui aurait pu se produire sous des conditions différentes.
+Tester des hypothèses alternatives	Comparer plusieurs explications possibles.
+Explorer les bifurcations	Étudier les changements de régime et les trajectoires alternatives.
+Examiner les singularités	Rechercher les situations où les comportements habituels cessent d’être applicables.
+
+9. Optimisation et conception
+
+Ces opérations obligent à produire une solution ou à améliorer une architecture.
+
+* Concevoir : élaborer une architecture répondant à des exigences.
+* Synthétiser : intégrer plusieurs résultats dans une structure cohérente.
+* Architecturer : organiser les composantes et leurs relations fonctionnelles.
+* Optimiser : rechercher une solution meilleure selon un objectif explicite.
+* Minimiser : réduire une grandeur donnée sous contraintes.
+* Maximiser : augmenter une grandeur donnée sous contraintes.
+* Arbitrer : gérer les compromis entre objectifs concurrents.
+* Dimensionner : sélectionner les capacités et dimensions nécessaires.
+* Configurer : définir l’organisation des composants.
+* Déployer : organiser l’application concrète d’une architecture.
+* Réguler : maintenir une variable dans une plage définie.
+* Stabiliser : empêcher l’évolution divergente d’un système.
+* Amortir : réduire l’amplitude d’une perturbation.
+* Redonder : prévoir plusieurs mécanismes capables d’assurer une même fonction.
+* Tolérer les défauts : maintenir une fonction malgré certaines défaillances.
+* Résilier les dépendances critiques : éliminer les dépendances uniques qui pourraient compromettre tout le système.
+* Modulariser : organiser un système en unités fonctionnelles distinctes.
+* Reconfigurer : modifier l’organisation d’un système en fonction des conditions.
+
+10. Analyse des défaillances et des comportements extrêmes
+
+Une catégorie qui mérite d’être explicitement exigée dans toute étude technique sérieuse.
+
+* Diagnostiquer les défaillances.
+* Identifier les modes de panne.
+* Déterminer les mécanismes de dégradation.
+* Analyser les chaînes de défaillances.
+* Examiner les défaillances en cascade.
+* Détecter les points de rupture.
+* Identifier les points uniques de défaillance.
+* Évaluer les marges de sécurité.
+* Tester les limites de fonctionnement.
+* Effectuer des essais de résistance.
+* Effectuer des essais de surcharge.
+* Analyser les scénarios de défaillance extrême.
+* Examiner les défaillances intermittentes.
+* Étudier les défaillances latentes.
+* Analyser les propagations d’erreurs.
+* Quantifier les probabilités de défaillance.
+* Évaluer la gravité des conséquences.
+* Déterminer les mécanismes de confinement.
+* Examiner la capacité de récupération.
+* Évaluer la résilience systémique.
+
+⸻
+
+11. Les opérations complémentaires les plus puissantes à combiner
+
+Voici maintenant le cœur de ton défi : les opérations qui ne remplacent pas les consignes initiales, mais qui ajoutent une nouvelle dimension à leur portée.
+
+Consigne de départ	Opération complémentaire	Ce que cela ajoute
+Détailler	Quantifier	Des valeurs mesurables.
+Énumérer	Taxonomiser	Une classification structurée.
+Élaborer	Formaliser	Une structure logique ou mathématique.
+Décortiquer	Décomposer récursivement	Une analyse à plusieurs niveaux.
+Expliquer	Établir les causalités	Les mécanismes responsables.
+Examiner	Auditer	Une vérification systématique.
+Comparer	Normaliser	Une base commune de comparaison.
+Décrire	Caractériser	Les propriétés distinctives.
+Analyser	Identifier les interdépendances	Les relations entre composantes.
+Développer	Explorer les ramifications	Les conséquences et domaines adjacents.
+Modéliser	Effectuer une analyse de sensibilité	La dépendance des résultats aux paramètres.
+Simuler	Tester les conditions limites	Les comportements aux frontières.
+Démontrer	Chercher à falsifier	La résistance de l’hypothèse à la réfutation.
+Concevoir	Analyser les modes de défaillance	Les risques structurels et fonctionnels.
+Synthétiser	Vérifier les invariants	Les propriétés communes qui subsistent.
+Extrapoler	Quantifier les incertitudes	Les limites des projections.
+Inventorier	Rechercher les éléments manquants	Les lacunes de couverture.
+Cartographier	Analyser les propagations	Les relations dynamiques dans l’ensemble.
+
+Ces distinctions sont cohérentes avec les ressources pédagogiques du CCDMD, qui différencient notamment développer, expliquer, démontrer, décrire et discuter, ainsi qu’avec les référentiels de verbes de consigne du ministère français chargé de la mer. 
+
+⸻
+
+12. La formulation intégrale à utiliser dans tes prochains travaux
+
+Voici une consigne qui combine ces opérations sans leur demander de réduire le niveau de complexité.
+
+Traite le sujet selon une démarche d’investigation multidimensionnelle, exhaustive et rigoureuse.
+
+Ne te limite pas à détailler, énumérer, élaborer, expliquer, décortiquer ou développer les éléments déjà identifiés.
+
+Complète ces opérations par des démarches intellectuelles distinctes et complémentaires :
+
+* Explorer les domaines connexes et les ramifications du sujet.
+* Inventorier les éléments, propriétés, variables et phénomènes pertinents.
+* Décomposer récursivement les structures jusqu’au niveau de granularité nécessaire.
+* Caractériser les composantes et différencier les éléments conceptuellement ou fonctionnellement proches.
+* Identifier les mécanismes, les causalités, les dépendances et les conditions limites.
+* Examiner les interactions directes, indirectes, croisées, simultanées et différées.
+* Quantifier les phénomènes lorsque les données et les modèles le permettent.
+* Formaliser les relations sous forme logique, mathématique, statistique ou algorithmique.
+* Comparer les modèles, hypothèses, mécanismes et résultats selon des critères explicites.
+* Examiner les postulats, détecter les biais et rechercher les contradictions.
+* Soumettre les hypothèses à des tentatives de réfutation.
+* Vérifier la reproductibilité, la robustesse et la validité des résultats.
+* Explorer les scénarios alternatifs, les extrapolations et les conditions extrêmes.
+* Déterminer les limites de validité et propager les incertitudes.
+* Identifier les lacunes documentaires, les inconnues et les éléments non résolus.
+* Examiner les conséquences de second, troisième et énième ordre lorsque leur existence est justifiable.
+* Détecter les rétroactions, les comportements émergents, les bifurcations et les défaillances en cascade.
+* Évaluer les possibilités de transposition, d’intégration, d’optimisation et d’exploitation.
+* Conserver la traçabilité entre chaque affirmation, donnée, hypothèse, calcul et conclusion.
+
+Ne fusionne pas des opérations intellectuelles distinctes sous une formulation générique. Ne considère pas deux termes comme équivalents lorsqu’ils produisent des résultats analytiques différents.
+
+Ne réduis pas la complexité du sujet pour faciliter sa présentation. Ne remplace pas une analyse approfondie par une synthèse. Ne supprime pas les nuances, les contradictions, les cas limites, les incertitudes ou les résultats défavorables.
+
+Lorsqu’une information est inconnue, indisponible, incertaine ou impossible à établir, indique-le explicitement. Ne complète jamais une lacune par une invention présentée comme un fait.
+
+L’objectif est d’augmenter la couverture analytique, la profondeur d’investigation, la précision, la vérifiabilité et la capacité de découverte, sans sacrifier la rigueur au profit de la concision.
+
+13. Une dernière distinction essentielle
+
+Il y a trois choses qu’il ne faut surtout pas confondre :
+
+1. Augmenter la quantité d’information : ajouter des détails, des exemples, des données et des références.
+2. Augmenter la profondeur d’analyse : examiner les causes, les mécanismes, les dépendances, les interactions et les conséquences.
+3. Augmenter la couverture intellectuelle : explorer des dimensions qui n’avaient même pas encore été envisagées.
+
+La troisième est particulièrement importante : elle permet de découvrir des questions auxquelles la consigne initiale ne faisait même pas allusion.
+
+Et c’est précisément ce qui distingue une réponse simplement longue d’une investigation réellement plus complète.
+
+Mon critère de réussite pour ton défi : chaque nouvelle opération doit apporter une dimension d’analyse identifiable. Si elle ne fait que reformuler une opération déjà présente, elle ne mérite pas une entrée distincte. Là, je vais faire une sélection stratégique plutôt qu’un simple classement de vocabulaire.
+
+Je retiens 42 opérations intellectuelles distinctes, choisies pour leur capacité à ouvrir de nouveaux angles d’investigation, à faire apparaître des relations jusque-là invisibles et à provoquer des ramifications analytiques directes.
+
+Je privilégie trois propriétés :
+
+* Ouverture : capacité à faire découvrir des éléments ou dimensions supplémentaires.
+* Profondeur : capacité à pénétrer les mécanismes internes et leurs relations.
+* Répercussion : capacité à faire apparaître les conséquences directes, indirectes et systémiques.
+
+Les 42 opérations à fort potentiel d’exploration
+
+I. Exploration et découverte
+
+Nº	Terme	Fonction distinctive
+1	Prospecter	Rechercher des éléments encore inconnus ou non recensés dans un domaine.
+2	Sonder	Explorer en profondeur les dimensions encore incertaines d’un sujet.
+3	Débusquer	Faire apparaître des éléments dissimulés, négligés ou difficilement perceptibles.
+4	Cartographier	Représenter les éléments, leurs positions, leurs relations et leurs connexions.
+5	Circonscrire	Déterminer les frontières, les limites et l’étendue réelle d’un domaine.
+6	Détecter	Repérer des phénomènes, signaux faibles, anomalies ou variations.
+7	Explorer les ramifications	Identifier les domaines adjacents et les prolongements possibles d’une découverte.
+
+II. Décomposition et investigation profonde
+
+Nº	Terme	Fonction distinctive
+8	Décomposer récursivement	Décomposer chaque composante à son tour jusqu’au niveau de granularité nécessaire.
+9	Désagréger	Séparer les éléments agrégés pour retrouver leurs contributions individuelles.
+10	Anatomiser	Examiner la constitution interne, les fonctions et l’organisation d’un système.
+11	Stratifier	Identifier les couches, niveaux et structures superposées.
+12	Dissocier	Séparer conceptuellement des éléments qui semblent liés ou confondus.
+13	Caractériser	Déterminer les propriétés précises qui définissent chaque composante.
+14	Identifier les conditions limites	Déterminer les frontières dans lesquelles un comportement demeure valide ou change de régime.
+
+III. Causalités et mécanismes
+
+Nº	Terme	Fonction distinctive
+15	Élucider	Faire émerger les mécanismes qui expliquent un phénomène encore mal compris.
+16	Remonter aux causes	Reconstruire les facteurs initiaux à l’origine d’un événement.
+17	Établir les causalités	Déterminer les relations de cause à effet et leurs conditions de validité.
+18	Identifier les dépendances	Découvrir les éléments dont le fonctionnement dépend d’autres variables.
+19	Détecter les rétroactions	Identifier les conséquences qui reviennent modifier le système qui les a produites.
+20	Examiner les conditions nécessaires et suffisantes	Déterminer ce qui doit être présent pour qu’un phénomène puisse ou doive se produire.
+
+IV. Interactions et comportements systémiques
+
+Nº	Terme	Fonction distinctive
+21	Croiser	Combiner plusieurs dimensions d’information pour faire émerger des relations nouvelles.
+22	Articuler	Déterminer comment plusieurs composantes s’organisent et fonctionnent ensemble.
+23	Coupler	Étudier les mécanismes par lesquels deux systèmes influencent réciproquement leur comportement.
+24	Examiner les interactions croisées	Étudier les effets combinés de plusieurs phénomènes simultanés.
+25	Évaluer les interférences	Déterminer comment plusieurs phénomènes se renforcent, se perturbent ou se neutralisent.
+26	Étudier les synergies et antagonismes	Identifier les effets collectifs qui amplifient ou contrarient les contributions individuelles.
+27	Détecter les comportements émergents	Identifier les propriétés collectives qui n’existent pas au niveau des éléments pris isolément.
+
+V. Formalisation et investigation quantitative
+
+Nº	Terme	Fonction distinctive
+28	Opérationnaliser	Transformer un concept abstrait en variables observables et mesurables.
+29	Formaliser	Traduire les relations en structures logiques, mathématiques ou algorithmiques.
+30	Adimensionnaliser	Construire des rapports sans dimension permettant de comparer des régimes physiques différents.
+31	Quantifier	Établir les grandeurs, intensités, proportions et amplitudes.
+32	Propager les incertitudes	Déterminer comment les incertitudes initiales affectent les résultats ultérieurs.
+33	Effectuer une analyse de sensibilité	Mesurer l’influence de chaque paramètre sur le comportement global.
+
+VI. Réfutation et validation
+
+Nº	Terme	Fonction distinctive
+34	Falsifier	Chercher activement les observations susceptibles de réfuter une hypothèse.
+35	Trianguler	Confronter plusieurs méthodes, sources ou modèles indépendants.
+36	Auditer	Examiner systématiquement la cohérence, les preuves, les calculs et la traçabilité.
+37	Évaluer la robustesse	Déterminer si les résultats résistent aux perturbations et aux variations des conditions.
+
+VII. Extrapolation et conséquences
+
+Nº	Terme	Fonction distinctive
+38	Extrapoler	Prolonger un modèle au-delà de son domaine directement observé, sous hypothèses explicites.
+39	Effectuer une analyse contrefactuelle	Examiner ce qui se produirait si certaines conditions initiales étaient différentes.
+40	Explorer les bifurcations	Identifier les conditions dans lesquelles un système peut basculer vers un autre régime de fonctionnement.
+41	Analyser les défaillances en cascade	Examiner comment une anomalie initiale peut déclencher une succession de défaillances.
+42	Évaluer la résilience systémique	Déterminer comment un système absorbe les perturbations, conserve ses fonctions et retrouve un équilibre.
+
+⸻
+
+Les 10 opérations que je placerais au cœur de notre architecture
+
+Parmi les 42, voici celles qui offrent une portée particulièrement transversale pour ton projet O.V.D.I.
+
+Priorité fonctionnelle	Opération	Ce qu’elle permet de découvrir
+1	Décomposer récursivement	Les cellules et sous-structures internes.
+2	Cartographier	L’organisation globale des phénomènes.
+3	Croiser	Les relations entre des domaines différents.
+4	Établir les causalités	Les mécanismes qui produisent les changements.
+5	Examiner les interactions croisées	Les effets simultanés entre phénomènes.
+6	Détecter les rétroactions	Les réactions qui reviennent modifier leur propre système.
+7	Détecter les comportements émergents	Les propriétés collectives imprévues.
+8	Formaliser	Les relations calculables et simulables.
+9	Falsifier	Les limites et les contradictions des modèles.
+10	Analyser les défaillances en cascade	Les conséquences d’une perturbation à travers toute l’architecture.
+
+La combinaison maîtresse
+
+Voici comment je réunirais les 42 opérations dans une seule directive de travail :
+
+Explorer → Prospecter → Sonder → Détecter → Cartographier → Décomposer récursivement → Anatomiser → Stratifier → Caractériser → Circonscrire → Élucider → Remonter aux causes → Établir les causalités → Identifier les dépendances → Croiser → Articuler → Coupler → Examiner les interactions croisées → Évaluer les interférences → Détecter les rétroactions → Détecter les comportements émergents → Opérationnaliser → Formaliser → Quantifier → Adimensionnaliser → Propager les incertitudes → Analyser la sensibilité → Falsifier → Trianguler → Auditer → Évaluer la robustesse → Extrapoler → Effectuer des analyses contrefactuelles → Explorer les bifurcations → Analyser les défaillances en cascade → Évaluer la résilience systémique.
+
+Les 42 ne doivent pas nécessairement être exécutées dans cet ordre : certaines doivent fonctionner simultanément ou être réitérées lorsque de nouvelles informations apparaissent.
+
+La distinction fondamentale : on ne demande plus seulement à une intelligence de produire davantage d’informations sur un sujet. On lui demande de découvrir les dimensions manquantes, les relations cachées, les mécanismes responsables, les conséquences et les conditions susceptibles d’invalider ses propres conclusions.
+
+C’est ce qui donne à cette sélection sa valeur : chaque opération ouvre une porte analytique différente, plutôt que de simplement demander de pousser plus fort sur la même porte. Oui, là je comprends mieux : tu ne veux plus une sélection de 42 mots. Tu veux un document de référence complet, qui contienne les 42 retenus, mais aussi tous les autres termes pertinents de l’inventaire. Chaque terme doit avoir sa propre définition, son explication et son développement, afin que la génération audio puisse s’y référer sans remplacer les mots par des synonymes ou en atténuer le sens.
+
+Je te prépare le bloc comme un document autonome à déposer dans tes notes. Petite précision : je n’ai pas pu récupérer mot pour mot l’intégralité de la toute première liste. Je reconstruis donc l’inventaire à partir des dix familles conservées et des 42 termes sélectionnés, en ajoutant les opérations distinctes qui complètent ces familles. Les définitions ci-dessous deviennent la référence exacte du document.
+
+RÉFÉRENTIEL DES OPÉRATIONS D’ANALYSE, D’EXPLORATION ET D’APPROFONDISSEMENT
+
+Directive générale d’utilisation
+
+Le présent document constitue un référentiel terminologique. Il rassemble des opérations intellectuelles, analytiques, scientifiques, critiques, comparatives, prospectives et systémiques.
+
+Chaque terme désigne une opération particulière. Les termes ne doivent pas être considérés comme des synonymes interchangeables, même lorsqu’ils appartiennent à une famille voisine. Chacun possède une fonction, un angle d’approche, une portée et des conséquences analytiques qui lui sont propres.
+
+Lorsqu’un terme est utilisé, il faut se référer à sa définition dans le présent document. Il faut respecter sa fonction exacte et appliquer l’opération qu’il désigne, plutôt que de la remplacer par une reformulation plus générale, plus courte ou moins exigeante.
+
+Les opérations peuvent être combinées. Elles peuvent également être appliquées successivement, récursivement ou simultanément, selon la nature du sujet étudié.
+
+L’objectif est de préserver la densité de l’analyse, de multiplier les angles d’investigation, de faire apparaître les relations directes et indirectes, et d’examiner les conséquences jusqu’à leurs ramifications.
+
+⸻
+
+I. EXPLORATION ET INVESTIGATION
+
+1. Prospecter
+
+Explorer méthodiquement un domaine afin d’identifier ce qui pourrait s’y trouver, y compris les éléments encore inconnus, peu visibles ou insuffisamment documentés. La prospection ouvre le champ de recherche sans présumer de ce qui sera découvert.
+
+2. Sonder
+
+Examiner en profondeur une zone, une hypothèse, un mécanisme ou une question précise afin d’en apprécier la composition, les propriétés et les éléments sous-jacents. Sonder implique de chercher au-delà de la première apparence.
+
+3. Débusquer
+
+Mettre au jour un élément dissimulé, négligé, masqué par une explication dominante ou difficile à repérer. L’opération vise spécifiquement ce qui échappe à une observation ordinaire.
+
+4. Explorer
+
+Parcourir méthodiquement les différentes dimensions d’un sujet, ses possibilités, ses mécanismes et ses limites. Explorer consiste à ouvrir plusieurs voies d’investigation sans réduire prématurément le champ.
+
+5. Cartographier
+
+Représenter l’organisation d’un domaine en identifiant ses composantes, leurs positions, leurs relations, leurs dépendances et leurs zones de séparation. La cartographie donne une vue structurée de l’ensemble.
+
+6. Circonscrire
+
+Délimiter précisément le périmètre d’un phénomène, d’une question ou d’une hypothèse. Cette opération distingue ce qui appartient au sujet de ce qui se trouve à l’extérieur de son domaine.
+
+7. Détecter
+
+Repérer la présence, l’apparition ou la variation d’un élément, d’un signal, d’une anomalie ou d’un phénomène. Détecter ne signifie pas nécessairement expliquer : cela établit d’abord qu’un élément mérite d’être examiné.
+
+8. Repérer
+
+Localiser un élément identifiable dans un ensemble. Le repérage établit où se trouve un phénomène, une donnée, une relation ou une anomalie.
+
+9. Inventorier
+
+Établir une liste structurée des éléments présents dans un domaine, sans nécessairement les interpréter. L’inventaire vise l’exhaustivité du recensement.
+
+10. Recenser
+
+Identifier et dénombrer systématiquement les éléments appartenant à une catégorie ou à un périmètre défini. Le recensement permet de connaître l’étendue d’un ensemble.
+
+11. Explorer les ramifications
+
+Suivre les prolongements d’un élément initial vers les conséquences, les relations secondaires, les effets indirects et les domaines connexes. Cette opération empêche de s’arrêter à la première conséquence observable.
+
+12. Remonter les ramifications
+
+Partir d’un effet, d’une conséquence ou d’un résultat pour retrouver les différentes branches de relations qui ont contribué à son apparition.
+
+⸻
+
+II. DÉCOMPOSITION ET STRUCTURE
+
+13. Décomposer
+
+Séparer un ensemble en éléments constitutifs afin d’examiner la fonction et les propriétés de chacune de ses parties.
+
+14. Décomposer récursivement
+
+Répéter la décomposition sur chaque sous-ensemble obtenu, aussi longtemps que cela apporte une information structurelle pertinente. L’opération révèle les niveaux successifs d’organisation.
+
+15. Désagréger
+
+Séparer des données, des groupes ou des phénomènes agrégés afin de faire apparaître les différences qui disparaissent dans leur présentation globale.
+
+16. Anatomiser
+
+Examiner minutieusement la constitution interne d’un système, comme on examinerait ses différentes structures, fonctions et articulations. L’anatomisation vise à comprendre comment l’ensemble est construit.
+
+17. Stratifier
+
+Organiser un phénomène en couches, niveaux ou strates distincts. La stratification permet d’étudier les différences de fonction, de profondeur, d’échelle ou de comportement entre ces niveaux.
+
+18. Dissocier
+
+Séparer conceptuellement ou matériellement des éléments qui sont souvent confondus, afin d’étudier leurs propriétés et leurs effets respectifs.
+
+19. Segmenter
+
+Diviser un ensemble en segments définis selon des critères explicites. Contrairement à une décomposition structurelle, la segmentation peut être fondée sur des intervalles, des périodes, des catégories ou des zones.
+
+20. Délimiter
+
+Établir les frontières d’une composante, d’une fonction ou d’un phénomène. La délimitation précise les limites de validité d’une analyse.
+
+21. Isoler
+
+Retirer provisoirement un élément de son environnement analytique afin d’étudier son comportement propre. L’isolement ne doit pas faire oublier que son comportement peut changer lorsqu’il est replacé dans le système.
+
+22. Décomposer fonctionnellement
+
+Séparer les différentes fonctions remplies par un même élément, même lorsque celles-ci sont matériellement réunies.
+
+23. Décomposer structurellement
+
+Identifier les composants, les assemblages, les interfaces et les niveaux d’organisation qui constituent un système.
+
+24. Identifier les conditions limites
+
+Déterminer les conditions imposées aux frontières d’un système ou d’un modèle. Ces conditions peuvent déterminer fortement les résultats obtenus à l’intérieur du domaine étudié.
+
+25. Caractériser
+
+Décrire les propriétés distinctives d’un élément au moyen de critères pertinents : nature, dimensions, comportement, composition, fonction et limites.
+
+26. Qualifier
+
+Attribuer à un phénomène ou à une propriété une caractérisation fondée sur des critères définis. Qualifier ne remplace pas la mesure lorsque celle-ci est possible.
+
+⸻
+
+III. MÉCANISMES ET CAUSALITÉ
+
+27. Élucider
+
+Rendre intelligible un mécanisme ou une situation dont le fonctionnement n’est pas encore clairement établi. L’élucidation cherche à lever les zones d’opacité.
+
+28. Remonter aux causes
+
+Partir d’un phénomène observable pour rechercher les événements, conditions et mécanismes qui ont contribué à le produire.
+
+29. Établir les causalités
+
+Identifier et justifier les relations causales entre différents événements ou variables. Il faut distinguer une véritable relation causale d’une simple coïncidence ou corrélation.
+
+30. Identifier les dépendances
+
+Déterminer quels éléments dépendent d’autres éléments pour fonctionner, apparaître, se maintenir ou évoluer.
+
+31. Détecter les rétroactions
+
+Identifier les mécanismes par lesquels les effets d’un phénomène reviennent modifier ses propres causes ou les conditions qui l’ont produit.
+
+32. Examiner les conditions nécessaires et suffisantes
+
+Déterminer les conditions indispensables à l’apparition d’un phénomène, puis celles qui, lorsqu’elles sont réunies, permettent à elles seules de garantir son apparition dans le cadre étudié.
+
+33. Retracer
+
+Reconstituer la succession des événements, transformations ou décisions ayant conduit à un état donné.
+
+34. Reconstituer
+
+Élaborer une représentation cohérente d’un mécanisme ou d’un état antérieur à partir des traces, données et relations disponibles.
+
+35. Déterminer les facteurs déclencheurs
+
+Identifier les éléments qui provoquent le passage d’un état à un autre, notamment lorsqu’un système franchit un seuil ou change de régime.
+
+36. Identifier les facteurs aggravants
+
+Repérer les éléments qui amplifient un phénomène, accélèrent sa progression ou augmentent ses conséquences.
+
+37. Identifier les facteurs inhibiteurs
+
+Repérer les éléments qui freinent, empêchent, réduisent ou interrompent le développement d’un phénomène.
+
+38. Distinguer cause, condition et conséquence
+
+Séparer le mécanisme qui produit un phénomène, les circonstances qui rendent ce mécanisme possible et les effets qui en résultent.
+
+39. Examiner les chaînes causales
+
+Suivre plusieurs relations causales successives afin de comprendre comment un événement initial peut produire une série d’effets intermédiaires et finaux.
+
+40. Analyser les causalités indirectes
+
+Étudier les effets produits par l’intermédiaire d’autres éléments, plutôt que par une action directe entre la cause initiale et le résultat final.
+
+⸻
+
+IV. RELATIONS, INTERACTIONS ET COMPORTEMENTS SYSTÉMIQUES
+
+41. Croiser
+
+Mettre en relation plusieurs ensembles de données, observations, disciplines ou hypothèses afin de faire apparaître des correspondances, des divergences ou des informations nouvelles.
+
+42. Articuler
+
+Examiner comment plusieurs composantes s’organisent et se raccordent pour former un ensemble fonctionnel.
+
+43. Coupler
+
+Étudier deux ou plusieurs systèmes ou phénomènes dont les états ou les évolutions sont mutuellement liés.
+
+44. Examiner les interactions croisées
+
+Étudier les effets produits lorsqu’un élément agit simultanément sur plusieurs autres éléments, ou lorsque plusieurs interactions se combinent.
+
+45. Évaluer les interférences
+
+Analyser la manière dont plusieurs phénomènes se superposent, se renforcent, se perturbent ou se modifient mutuellement.
+
+46. Étudier les synergies et antagonismes
+
+Identifier les situations dans lesquelles plusieurs éléments produisent ensemble un effet supérieur, inférieur ou différent de la somme de leurs effets séparés.
+
+47. Détecter les comportements émergents
+
+Identifier les comportements collectifs qui apparaissent à partir des interactions locales entre les composantes d’un système, sans être nécessairement présents dans chacune d’elles individuellement.
+
+48. Corréler
+
+Mesurer ou examiner la manière dont deux ou plusieurs variables évoluent ensemble, sans conclure automatiquement que l’une provoque l’autre.
+
+49. Mettre en correspondance
+
+Associer des éléments appartenant à des ensembles distincts selon des relations identifiables, des critères communs ou des correspondances fonctionnelles.
+
+50. Relier
+
+Établir l’existence d’un rapport entre des éléments, des événements, des variables ou des mécanismes.
+
+51. Distinguer les niveaux d’interaction
+
+Séparer les interactions locales, intermédiaires et globales afin de déterminer à quelle échelle elles se produisent et quelles conséquences elles entraînent.
+
+52. Analyser les interactions différées
+
+Examiner les relations dans lesquelles l’effet d’une action n’apparaît qu’après un délai déterminé.
+
+53. Analyser la propagation
+
+Suivre le déplacement d’un signal, d’une perturbation, d’une variation ou d’un effet à travers un système.
+
+54. Étudier la synchronisation
+
+Déterminer dans quelle mesure plusieurs composantes coordonnent leurs évolutions temporelles.
+
+55. Étudier la désynchronisation
+
+Examiner les décalages temporels entre les composantes et les conséquences de ces décalages sur le fonctionnement global.
+
+56. Examiner les effets de seuil
+
+Identifier les valeurs ou conditions à partir desquelles un phénomène change brusquement de comportement ou déclenche une nouvelle réponse.
+
+57. Étudier les phénomènes de cascade
+
+Analyser comment une perturbation initiale se transmet d’un élément à un autre et peut provoquer une succession d’effets.
+
+58. Identifier les dépendances circulaires
+
+Repérer les situations dans lesquelles plusieurs éléments dépendent les uns des autres de manière réciproque.
+
+⸻
+
+V. QUANTIFICATION, MESURE ET FORMALISATION
+
+59. Opérationnaliser
+
+Transformer un concept général en éléments observables, mesurables ou vérifiables, afin de permettre son étude concrète.
+
+60. Formaliser
+
+Traduire une idée, un mécanisme ou une relation dans un langage structuré : définitions, variables, règles, équations, modèles ou procédures.
+
+61. Adimensionnaliser
+
+Transformer des grandeurs physiques en rapports sans dimension afin de comparer des phénomènes, d’identifier des régimes de fonctionnement ou de faire apparaître des similitudes.
+
+62. Quantifier
+
+Attribuer une valeur numérique à une propriété, une variation ou un phénomène selon une méthode de mesure définie.
+
+63. Mesurer
+
+Déterminer expérimentalement ou par observation la valeur d’une grandeur, avec une unité, une méthode et une incertitude associées.
+
+64. Estimer
+
+Déterminer une valeur approximative à partir de données incomplètes, d’un modèle ou d’une méthode d’inférence. Une estimation doit être distinguée d’une mesure directe.
+
+65. Calculer
+
+Appliquer des opérations mathématiques définies à des données ou à des variables afin d’obtenir un résultat reproductible.
+
+66. Modéliser
+
+Construire une représentation simplifiée d’un phénomène ou d’un système pour en étudier le fonctionnement, les comportements et les conséquences.
+
+67. Paramétrer
+
+Définir les variables et les valeurs qui déterminent le comportement d’un modèle ou d’un système.
+
+68. Établir les équations gouvernantes
+
+Identifier les relations mathématiques fondamentales qui décrivent l’évolution ou l’équilibre du phénomène étudié.
+
+69. Propager les incertitudes
+
+Déterminer comment les incertitudes présentes dans les données ou paramètres initiaux influencent l’incertitude des résultats calculés.
+
+70. Effectuer une analyse de sensibilité
+
+Mesurer la manière dont les résultats d’un modèle varient lorsque ses paramètres ou ses conditions initiales sont modifiés.
+
+71. Établir les plages de validité
+
+Déterminer les conditions dans lesquelles une mesure, une équation, une hypothèse ou un modèle demeure applicable.
+
+72. Établir les marges de tolérance
+
+Déterminer les écarts acceptables autour d’une valeur ou d’un état de référence, en fonction des exigences du système.
+
+73. Caractériser les régimes
+
+Identifier les différents modes de fonctionnement d’un phénomène selon les valeurs de ses paramètres et les conditions auxquelles il est soumis.
+
+74. Effectuer une analyse dimensionnelle
+
+Examiner les dimensions physiques des grandeurs afin de vérifier la cohérence des relations, des équations et des modèles.
+
+⸻
+
+VI. EXAMEN CRITIQUE ET VALIDATION ÉPISTÉMIQUE
+
+75. Falsifier
+
+Formuler et rechercher des observations ou des expériences susceptibles de démontrer qu’une hypothèse est fausse. Une hypothèse qui ne peut rencontrer aucun test défavorable n’est pas suffisamment exposée à la vérification.
+
+76. Trianguler
+
+Confronter plusieurs méthodes, sources ou approches indépendantes afin d’évaluer si elles conduisent à des résultats compatibles.
+
+77. Auditer
+
+Examiner systématiquement la qualité, la cohérence, la traçabilité et la conformité d’un raisonnement, d’un modèle, d’une procédure ou d’un système.
+
+78. Évaluer la robustesse
+
+Déterminer si un résultat ou un système conserve ses propriétés essentielles lorsque les conditions, les paramètres ou les hypothèses varient.
+
+79. Vérifier
+
+Comparer une affirmation, un calcul ou un résultat à des critères, des données ou des procédures permettant d’en établir la conformité.
+
+80. Valider
+
+Évaluer si un modèle, une méthode ou un résultat représente correctement le phénomène ou répond effectivement à l’objectif défini.
+
+81. Réfuter
+
+Présenter les éléments qui contredisent une proposition ou démontrent qu’elle ne peut être maintenue dans les conditions considérées.
+
+82. Corroborer
+
+Rechercher des éléments indépendants qui renforcent la crédibilité d’une hypothèse sans prétendre la démontrer définitivement.
+
+83. Reproduire
+
+Répéter une démarche, une expérience ou un calcul selon des conditions suffisamment précises pour vérifier si le résultat peut être obtenu de nouveau.
+
+84. Répliquer
+
+Réaliser une étude indépendante visant à vérifier la stabilité d’un résultat ou d’une conclusion.
+
+85. Examiner les biais
+
+Identifier les facteurs systématiques susceptibles de déformer les observations, les mesures, les choix méthodologiques ou les conclusions.
+
+86. Tester la cohérence interne
+
+Vérifier si les différentes parties d’un raisonnement, d’un modèle ou d’une théorie sont compatibles entre elles.
+
+87. Examiner la cohérence externe
+
+Comparer un modèle ou une proposition avec les connaissances, observations et contraintes établies dans son environnement scientifique ou technique.
+
+88. Distinguer fait, hypothèse et inférence
+
+Identifier ce qui est directement observé, ce qui est posé provisoirement et ce qui est déduit à partir d’autres éléments.
+
+89. Évaluer la traçabilité
+
+Vérifier si chaque résultat peut être relié à ses données, hypothèses, méthodes et opérations de calcul d’origine.
+
+⸻
+
+VII. COMPARAISON ET DIFFÉRENCIATION
+
+90. Comparer
+
+Examiner plusieurs éléments selon des critères communs afin d’identifier leurs ressemblances, leurs différences et leurs écarts.
+
+91. Contraster
+
+Mettre particulièrement en évidence les différences entre deux ou plusieurs éléments, notamment lorsque leurs propriétés sont opposées ou divergentes.
+
+92. Discriminer
+
+Établir des critères permettant de distinguer des phénomènes ou des catégories proches, mais non équivalents.
+
+93. Classifier
+
+Répartir des éléments en catégories selon des propriétés ou des critères définis.
+
+94. Hiérarchiser
+
+Organiser des éléments selon un ordre fondé sur un critère explicite : importance, intensité, priorité, dépendance ou niveau d’influence.
+
+95. Différencier
+
+Identifier les propriétés qui rendent deux éléments distincts, même lorsqu’ils partagent certaines caractéristiques.
+
+96. Confronter
+
+Mettre directement en présence des hypothèses, des résultats ou des explications afin d’examiner leurs accords, leurs contradictions et leurs incompatibilités.
+
+97. Établir des équivalences
+
+Déterminer si des expressions, des modèles ou des opérations différentes représentent effectivement la même relation dans un cadre défini.
+
+98. Identifier les non-équivalences
+
+Repérer les situations où des éléments qui semblent comparables ne peuvent pas être substitués l’un à l’autre.
+
+99. Comparer à critères constants
+
+Comparer plusieurs éléments en maintenant les mêmes conditions et critères d’évaluation, afin de limiter les distorsions dues au changement de méthode.
+
+⸻
+
+VIII. PROJECTION, EXTRAPOLATION ET PROSPECTIVE
+
+100. Extrapoler
+
+Étendre une tendance ou une relation observée au-delà de la plage directement documentée, en explicitant les hypothèses nécessaires à cette extension.
+
+101. Effectuer une analyse contrefactuelle
+
+Examiner ce qui aurait pu se produire si une condition, une décision ou un événement avait été différent.
+
+102. Explorer les bifurcations
+
+Étudier les situations dans lesquelles de faibles différences de conditions peuvent conduire un système vers des trajectoires ou des états distincts.
+
+103. Projeter
+
+Construire une représentation d’un état futur possible à partir de conditions initiales, d’hypothèses et de règles d’évolution définies.
+
+104. Anticiper
+
+Identifier les conséquences possibles avant leur apparition, à partir des mécanismes et des tendances disponibles.
+
+105. Simuler
+
+Faire évoluer un modèle selon des règles définies afin d’observer les résultats produits dans différentes conditions.
+
+106. Scénariser
+
+Construire plusieurs trajectoires possibles en faisant varier les hypothèses, les événements ou les conditions de départ.
+
+107. Explorer les trajectoires
+
+Étudier les chemins possibles qu’un système peut suivre entre plusieurs états, plutôt que de considérer uniquement son état initial et son état final.
+
+108. Examiner les effets différés
+
+Rechercher les conséquences qui apparaissent après un délai, parfois longtemps après l’événement initial.
+
+109. Examiner les effets cumulatifs
+
+Étudier les conséquences produites par l’accumulation progressive de plusieurs actions, expositions ou perturbations.
+
+110. Examiner les effets non linéaires
+
+Analyser les situations dans lesquelles une variation des causes ne produit pas une variation proportionnelle des effets.
+
+111. Déterminer les seuils de transition
+
+Identifier les valeurs critiques à partir desquelles un système change de régime, de stabilité ou de comportement.
+
+⸻
+
+IX. OPTIMISATION, CONCEPTION ET TRANSFORMATION
+
+112. Optimiser
+
+Rechercher une configuration qui améliore un ou plusieurs critères définis, tout en respectant les contraintes du problème.
+
+113. Concevoir
+
+Élaborer l’organisation d’un système, d’un dispositif ou d’une méthode en définissant ses fonctions, ses composants et leurs relations.
+
+114. Architecturer
+
+Définir l’organisation générale d’un ensemble complexe, ses sous-systèmes, ses interfaces, ses flux et ses principes de coordination.
+
+115. Dimensionner
+
+Déterminer les valeurs géométriques, physiques ou fonctionnelles nécessaires pour répondre à des exigences données.
+
+116. Ajuster
+
+Modifier certains paramètres afin de rapprocher le comportement d’un système d’un objectif ou d’une plage de fonctionnement définie.
+
+117. Réguler
+
+Agir sur un système pour maintenir ou ramener une grandeur vers une valeur ou une plage de référence.
+
+118. Stabiliser
+
+Réduire les variations indésirables ou empêcher qu’une perturbation entraîne une évolution incontrôlée.
+
+119. Distribuer
+
+Répartir des ressources, des charges, des fonctions ou des flux entre plusieurs composantes selon des critères déterminés.
+
+120. Centraliser
+
+Concentrer certaines fonctions, informations ou décisions dans un point ou une structure commune.
+
+121. Décentraliser
+
+Répartir les fonctions ou les capacités de décision entre plusieurs unités afin de limiter la dépendance à un point unique.
+
+122. Modulariser
+
+Organiser un système en unités distinctes pouvant être étudiées, remplacées, adaptées ou développées séparément.
+
+123. Intégrer
+
+Assembler plusieurs composantes de manière à leur permettre de fonctionner au sein d’un ensemble cohérent.
+
+124. Reconfigurer
+
+Modifier l’organisation ou les relations entre les composantes sans nécessairement remplacer l’ensemble du système.
+
+125. Arbitrer
+
+Choisir entre plusieurs possibilités lorsque les objectifs, les ressources ou les contraintes entrent en conflit.
+
+126. Évaluer les compromis
+
+Déterminer ce qui est gagné, perdu ou déplacé lorsqu’une caractéristique est améliorée au prix d’une autre.
+
+⸻
+
+X. DÉFAILLANCES, EXTRÊMES ET RÉSILIENCE
+
+127. Analyser les défaillances en cascade
+
+Étudier comment la défaillance d’un élément peut provoquer celle d’autres éléments par l’intermédiaire de dépendances et d’interactions successives.
+
+128. Évaluer la résilience systémique
+
+Déterminer la capacité d’un système à absorber une perturbation, à conserver ses fonctions essentielles, à se réorganiser ou à retrouver un état fonctionnel.
+
+129. Identifier les modes de défaillance
+
+Recenser les différentes manières dont une composante ou un système peut cesser de remplir sa fonction.
+
+130. Examiner les points de rupture
+
+Identifier les endroits, conditions ou seuils où une structure, une relation ou un mécanisme risque de perdre sa continuité.
+
+131. Détecter les vulnérabilités
+
+Repérer les propriétés qui rendent un système particulièrement sensible à certaines perturbations ou défaillances.
+
+132. Analyser les dégradations progressives
+
+Étudier la diminution graduelle des performances ou des propriétés d’un système sous l’effet du temps, de l’usure ou des sollicitations.
+
+133. Évaluer les marges de sécurité
+
+Déterminer la distance entre les conditions normales de fonctionnement et les limites à partir desquelles une défaillance peut apparaître.
+
+134. Analyser les scénarios extrêmes
+
+Examiner les conditions rares, sévères ou exceptionnelles susceptibles de produire des conséquences importantes.
+
+135. Identifier les points uniques de défaillance
+
+Repérer les composants ou fonctions dont la perte peut compromettre à elle seule une fonction essentielle du système.
+
+136. Examiner les mécanismes de récupération
+
+Étudier les moyens par lesquels un système peut retrouver une capacité fonctionnelle après une perturbation ou une défaillance.
+
+137. Évaluer la tolérance aux défauts
+
+Déterminer dans quelle mesure un système peut continuer à fonctionner malgré la présence d’erreurs, de défauts ou de composants défaillants.
+
+138. Analyser la propagation des dommages
+
+Suivre la transmission d’une détérioration d’une zone ou d’un composant vers d’autres parties du système.
+
+⸻
+
+XI. DISTINCTIONS TERMINOLOGIQUES ESSENTIELLES
+
+Les opérations suivantes doivent rester distinctes :
+
+* Prospecter consiste à rechercher ce qui pourrait être présent ; sonder consiste à examiner en profondeur une zone ou une question déterminée.
+* Détecter consiste à repérer un phénomène ; élucider consiste à en rendre le fonctionnement intelligible.
+* Décomposer consiste à séparer les constituants ; désagréger consiste à faire apparaître les éléments masqués par une présentation agrégée.
+* Dissocier consiste à séparer des éléments confondus ; isoler consiste à examiner provisoirement un élément hors de son environnement.
+* Caractériser consiste à décrire les propriétés ; quantifier consiste à leur attribuer une valeur numérique.
+* Corréler consiste à examiner une variation commune ; établir les causalités consiste à justifier un lien de cause à effet.
+* Articuler consiste à examiner l’organisation des relations ; coupler consiste à étudier des systèmes dont les évolutions sont liées.
+* Simuler consiste à faire évoluer un modèle ; extrapoler consiste à étendre une relation au-delà des données directement observées.
+* Vérifier consiste à confronter un résultat à des critères ; valider consiste à établir son adéquation au phénomène ou à l’objectif étudié.
+* Optimiser consiste à améliorer selon des critères ; arbitrer consiste à choisir lorsque plusieurs critères entrent en conflit.
+* Stabiliser consiste à réduire les variations ; réguler consiste à agir sur le système pour maintenir ou retrouver une référence.
+* Robustesse désigne la conservation des propriétés sous variation des conditions ; résilience désigne la capacité à absorber une perturbation et à maintenir ou retrouver les fonctions essentielles.
+
+Ces distinctions ne sont pas décoratives. Elles déterminent la nature de l’opération réellement effectuée et la portée du résultat obtenu.
+
+⸻
+
+XII. LES 42 OPÉRATIONS PRIORITAIRES
+
+Les 42 opérations suivantes constituent une sélection transversale particulièrement riche en possibilités d’approfondissement. Elles ne remplacent pas les autres opérations du référentiel.
+
+1. Prospecter
+2. Sonder
+3. Débusquer
+4. Cartographier
+5. Circonscrire
+6. Détecter
+7. Explorer les ramifications
+8. Décomposer récursivement
+9. Désagréger
+10. Anatomiser
+11. Stratifier
+12. Dissocier
+13. Caractériser
+14. Identifier les conditions limites
+15. Élucider
+16. Remonter aux causes
+17. Établir les causalités
+18. Identifier les dépendances
+19. Détecter les rétroactions
+20. Examiner les conditions nécessaires et suffisantes
+21. Croiser
+22. Articuler
+23. Coupler
+24. Examiner les interactions croisées
+25. Évaluer les interférences
+26. Étudier les synergies et antagonismes
+27. Détecter les comportements émergents
+28. Opérationnaliser
+29. Formaliser
+30. Adimensionnaliser
+31. Quantifier
+32. Propager les incertitudes
+33. Effectuer une analyse de sensibilité
+34. Falsifier
+35. Trianguler
+36. Auditer
+37. Évaluer la robustesse
+38. Extrapoler
+39. Effectuer une analyse contrefactuelle
+40. Explorer les bifurcations
+41. Analyser les défaillances en cascade
+42. Évaluer la résilience systémique
+
+⸻
+
+XIII. DIRECTIVE POUR L’UTILISATION DANS LES TROIS DOCUMENTS ET LA GÉNÉRATION AUDIO
+
+Le présent référentiel doit être considéré comme la source terminologique commune aux trois documents.
+
+Tous les termes peuvent être mobilisés, et non uniquement les 42 opérations prioritaires. Les autres opérations conservent leur pleine importance et ne doivent pas être écartées simplement parce qu’elles ne figurent pas dans la sélection des 42.
+
+Lorsqu’une consigne demande d’appliquer une opération, il faut :
+
+1. reprendre le terme exact ;
+2. respecter sa définition dans ce référentiel ;
+3. effectuer l’opération correspondante ;
+4. préserver sa distinction avec les autres opérations ;
+5. examiner les conséquences directes, indirectes et différées lorsque cela est pertinent ;
+6. conserver les relations entre les différentes opérations lorsqu’elles sont combinées ;
+7. ne pas remplacer une opération précise par une formulation générale qui en réduirait la portée.
+
+Pour la génération audio, les termes doivent être employés conformément à leur définition exacte dans le présent document. La narration doit préserver les distinctions terminologiques et expliquer les opérations lorsqu’elles sont utilisées, plutôt que de simplement les nommer.
+
+Les 42 opérations prioritaires et toutes les autres opérations du référentiel doivent rester disponibles pour les trois documents. Aucune sélection ne doit être interprétée comme une exclusion des termes restants.
+
+(Fin du référentiel — elle va) genre des inusité non conventionnelle atypique deplacer les à l’interprétation dans l’optique, où est-ce que celle-ci est ouverte, positive et donne lieu direct à l’énumération extrapolant et si plus de contenu au contenant CHAMPOR / SG-94 — OPÉRATIONS ADDITIONNELLES
+
+Méthode de recherche. J'ai balayé les 138 entrées de ton référentiel, puis j'ai cherché des opérations qui (a) ne sont pas dans la liste, (b) ne sont pas des reformulations d'entrées existantes, (c) ouvrent une dimension analytique réelle. Chaque terme ci-dessous est inusité, non conventionnel ou technique — pas du vocabulaire courant recyclé. La colonne « distinction » est la clause : elle dit précisément ce que l'opération fait que rien dans ta liste ne fait.
+
+---
+
+I — DÉPLACEMENT DU CADRE
+
+Terme Fonction Distinction critique
+Réinscrire Replacer un élément dans un cadre plus large pour en révéler le sens transformé ≠ contextualiser (qui ajoute du contexte) : réinscrire change le cadre d'intelligibilité, pas seulement l'environnement
+Décentrer Déplacer le foyer d'analyse hors du centre habituel ≠ changer de perspective : décentrer est l'acte précis de retirer au centre son privilège
+Reframer / Re-cadrer Substituer un cadre d'interprétation à un autre ≠ comparer : reframer remplace le cadre, ne le confronte pas
+Déporter Transférer l'attention sur une zone marginalisée par la formulation initiale ≠ explorer : déporter est un acte directionnel de déplacement forcé
+Inverser Retourner le problème (charge de la preuve, sens de la flèche causale) ≠ contraster : inverser échange les pôles, ne les compare pas
+Renverser Retourner dialectiquement une position en son opposé constitutif ≠ inverser : renverser a une dimension génétique — la position opposée est produite, pas seulement échangée
+Transposer le cadre Faire migrer une question d'un régime de sens à un autre ≠ traduire : la transposition porte sur le cadre, pas sur le contenu
+
+---
+
+II — MÉTA-NIVEAU ET RÉFLEXIVITÉ
+
+Terme Fonction Distinction critique
+Méta-analyser Analyser l'analyse elle-même : ses présupposés, sa forme, ses angles morts ≠ auditer (qui vérifie la conformité) : la méta-analyse porte sur la structure de l'analyse, pas sur sa correction
+Déconstruire Révéler les oppositions hiérarchiques implicites qui structurent un concept ≠ décomposer : décomposer sépare des parties ; déconstruire montre que la hiérarchie des parties est un effet de construction
+Dénaturaliser Montrer que ce qui semble naturel est historiquement construit ≠ historiciser : dénaturaliser est un acte critique qui retire l'évidence, pas une simple mise en contexte
+Naturaliser Montrer que ce qui semble construit est naturel (opération inverse, tout aussi nécessaire) ≠ expliquer : naturaliser déplace la charge de la preuve vers l'artefact
+Réifier Traiter une abstraction comme une chose pour en examiner les effets ≠ formaliser : réifier est un acte méthodologique — on fait comme si, pour voir ce que ça produit
+Déréifier Dissoudre une réification : montrer que la « chose » était un processus ≠ dissocier : déréifier défait l'ontologie de l'objet, pas seulement ses composants
+Hypostasier Donner une substance à une abstraction (souvent pour en révéler le coût) ≠ réifier : hypostasier est le geste métaphysique dont réifier est la version méthodologique
+Époché Suspendre le jugement d'existence sur un objet pour l'examiner tel qu'il apparaît ≠ isoler : l'époché ne retire pas l'objet du monde, il suspend la croyance en son existence
+
+---
+
+III — GÉNÉALOGIE ET HISTORICITÉ
+
+Terme Fonction Distinction critique
+Généalogiser Remonter à la formation d'un concept, à ses conditions d'émergence, à ses transformations ≠ remonter aux causes (causalité efficiente) : la généalogie remonte à la constitution du concept, pas à ce qui l'a produit
+Archéologiser Remonter aux conditions de possibilité d'un discours (ce qui devait être en place pour qu'il soit énonçable) ≠ généalogiser : l'archéologie fouille les conditions de possibilité, pas la formation historique
+Historiciser Replacer dans une genèse datée et documentée ≠ contextualiser : historiciser est spécifiquement temporel, contextualiser est plus large
+
+---
+
+IV — OPÉRATIONS STRUCTURALES PURES
+
+Terme Fonction Distinction critique
+Dualiser Passer à la structure duale (espace dual, catégorie opposée, problème dual) ≠ inverser : la dualité est une transformation structurelle qui préserve l'information sous une autre forme
+Quotienter Identifier ce qui est équivalent, ne garder que les classes ≠ classifier : quotienter est un acte de réduction structurelle — on perd l'identité des éléments, on garde la structure
+Envelopper Construire l'enveloppe (convexe, topologique, fonctionnelle) d'un ensemble ≠ étendre : envelopper est l'acte de fermeture minimale — on ajoute le strict nécessaire pour obtenir une propriété
+Restreindre Passer à un sous-domaine pour tester une propriété ≠ circonscrire : restreindre est un acte actif de réduction du domaine, pas une délimitation descriptive
+Étendre Passer à un sur-domaine pour tester la validité d'une propriété ≠ extrapoler (qui prolonge une tendance numérique) : étendre est un acte structurel de généralisation du cadre
+Symétriser Imposer une symétrie à un objet pour révéler sa structure invariante ≠ comparer : symétriser est un acte de construction — on fabrique l'objet symétrique pour voir ce qui résiste
+Diagonaliser Extraire les modes propres (directions invariantes) d'un opérateur ≠ décomposer : la diagonalisation isole les directions propres, pas les composants
+Perturber Introduire une perturbation contrôlée pour révéler la réponse structurelle ≠ tester : la perturbation est un acte de sollicitation qui produit de l'information sur la structure interne
+Dégénérer Étudier la dégénérescence (cas où une structure perd sa rigidité) ≠ examiner les cas limites : la dégénérescence est un phénomène structurel (perte de rang, perte de distinction), pas un simple cas extrême
+
+---
+
+V — ACTES LOGIQUES ET DIALECTIQUES
+
+Terme Fonction Distinction critique
+Conjecturer Poser une hypothèse hardie sans preuve complète, pour la soumettre au test ≠ extrapoler : conjecturer est un acte créatif de proposition, pas une prolongation du connu
+Prolepser Anticiper une objection et y répondre par avance dans l'énoncé ≠ anticiper (qui projette des conséquences) : prolepser est une figure dialectique — on introduit l'objection pour la désarmer
+Concéder Accorder un point à l'adversaire pour concentrer l'attaque ailleurs ≠ comparer : concéder est un acte stratégique de cession partielle
+Récuser Rejeter en bloc une prémisse comme invalide ≠ réfuter (qui démontre la fausseté) : récuser est un rejet de validité, pas de vérité
+Réduire à l'absurde Pousser une thèse à ses conséquences absurdes pour la réfuter ≠ falsifier : la reductio est un acte logique déductif — on ne teste pas, on dérive jusqu'à la contradiction
+Infirmer Affaiblir une hypothèse sans la réfuter ≠ réfuter (qui exclut) : infirmer est un affaiblissement gradué, pas une exclusion
+Axiomatiser Poser les axiomes d'un système et en dériver les conséquences ≠ formaliser : axiomatiser est l'acte de fondation — on choisit les points de départ, on ne traduit pas
+
+---
+
+VI — ENGENDREMENT ET INSTANCIATION
+
+Terme Fonction Distinction critique
+Engendrer Produire un objet par génération à partir d'une règle ≠ construire : engendrer insiste sur la règle de production, pas sur l'objet produit
+Instancier Produire une instance concrète d'une structure abstraite ≠ exemplifier (qui donne un exemple illustratif) : instancier est un acte de construction qui produit un objet satisfaisant la structure
+Contre-exemplifier Produire un contre-exemple qui réfute une généralisation ≠ falsifier (qui est l'acte de tester) : le contre-exemple est l'objet qui réfute, pas l'acte
+Dériver Suivre une chaîne de transformations pour obtenir un résultat à partir d'un point de départ ≠ calculer : dériver insiste sur la chaîne de transformations, pas sur le résultat
+Schématiser Construire un schème qui rend possible l'application d'un concept à une intuition (Kant) ≠ modéliser : le schème est un dispositif de médiation entre concept et intuition, pas une représentation du réel
+
+---
+
+VII — CRITIQUE RADICALE
+
+Terme Fonction Distinction critique
+Radicaliser Pousser une position à son extrême pour révéler ses conséquences ultimes ≠ extrapoler : radicaliser est un acte de pensée — on pousse la logique, pas une tendance numérique
+Relativiser Poser une relation à un cadre de référence et montrer que le jugement en dépend ≠ contextualiser : relativiser est un acte épistémique — on montre que la validité dépend du cadre
+Défaire Défaire une évidence en montrant ce qu'elle recouvre ≠ déconstruire : défaire est plus modeste — on démonte une évidence sans prétendre en révéler la hiérarchie constitutive
+
+---
+
+VIII — TRADUCTION, INTERPRÉTATION, EXPLICITATION
+
+Terme Fonction Distinction critique
+Traduire (au sens fort) Transposer entre régimes de sens, pas seulement entre langues ≠ reformuler : traduire change de régime — on passe d'un vocabulaire à un autre irréductible
+Interpréter (herméneutique) Déployer le sens d'un texte ou d'un phénomène dans son horizon ≠ expliquer : interpréter déploie le sens, expliquer identifie les causes
+Expliciter Rendre explicite ce qui était déjà là, implicite ≠ développer (qui ajoute du contenu) : expliciter révèle ce qui était présent sans être dit
+Annoter Ajouter des annotations critiques en marge d'un texte ou d'un raisonnement ≠ commenter : annoter est un acte d'accompagnement qui fixe une trace critique
+Indexer Attacher un index (référence stable, traçabilité fine) à un élément ≠ référencer : indexer est un acte de stabilisation — on fixe un point d'accès
+Éditer (philologique) Établir un texte à partir de variantes, choisir les leçons ≠ compiler : éditer est un acte critique — on choisit, on justifie, on fixe
+
+---
+
+Les 12 que je placerais au-dessus des 42
+
+Si je devais n'en garder que douze, par pouvoir d'ouverture analytique :
+
+Rang Terme Pourquoi il ouvre plus que les 42
+1 Déconstruire Révèle les hiérarchies implicites — les 42 n'ont rien pour ça
+2 Généalogiser Remonte à la formation du concept — les 42 remontent aux causes, pas à la constitution
+3 Méta-analyser Analyse l'analyse — les 42 portent sur l'objet, pas sur l'acte
+4 Décentrer Déplace le foyer — les 42 explorent, mais restent centrés
+5 Dualiser Transforme structurellement — les 42 ne dualisent pas
+6 Quotienter Réduit en préservant la structure — les 42 ne quotientent pas
+7 Conjecturer Crée des propositions — les 42 projettent, mais ne créent pas
+8 Prolepser Anticipe l'objection — les 42 répondent, mais n'anticipent pas l'attaque
+9 Réduire à l'absurde Dérive jusqu'à la contradiction — les 42 testent, mais ne dérivent pas
+10 Dénaturaliser Retire l'évidence — les 42 examinent, mais ne dénaturalisent pas
+11 Instancier Produit l'instance — les 42 exemplifient, mais n'instancient pas
+12 Schématiser Médiatise concept et intuition — les 42 modélisent, mais ne schématisent pas
+
+---
+
+Ce qui est vraiment neuf — et ce qui ne l'est pas
+
+Vraiment neuf (absent des 138) : déconstruire, généalogiser, archéologiser, réinscrire, décentrer, reframer, déporter, inverser, renverser, transposer le cadre, méta-analyser, dénaturaliser, naturaliser, réifier, déréifier, hypostasier, époché, dualiser, quotienter, envelopper, restreindre, étendre, symétriser, diagonaliser, perturber, dégénérer, conjecturer, prolepser, concéder, récuser, réduire à l'absurde, infirmer, axiomatiser, engendrer, instancier, contre-exemplifier, dériver, schématiser, radicaliser, relativiser, défaire, traduire, interpréter, expliciter, annoter, indexer, éditer, historiciser.
+
+Faux-amis à ne pas ajouter (déjà couverts ou synonymes) : contextualiser (= réinscrire, plus faible), reformuler (= traduire, plus faible), commenter (= annoter, plus faible), compiler (= éditer, plus faible), exemplifier (= instancier, plus faible), construire (= engendrer, plus faible), généraliser (= étendre, plus faible), particulariser (= restreindre, plus faible), retourner (= inverser, plus faible).
+
+---
+
+Clause finale — rien n'arrondit
+
+Chaque terme ci-dessus ajoute une opération réelle, pas un synonyme. Aucun ne dilue, aucun ne facilite, aucun ne rend le sujet plus léger. Les tableaux sont volontairement serrés : la colonne « distinction » est la clause — elle dit ce que l'opération fait que rien dans ta liste ne fait. Si un terme te semble redondant avec une entrée existante, c'est que la distinction n'a pas été lue attentivement — ou qu'il faut la retirer.
+
+Le référentiel passe de 138 à 186 opérations. Le contenant s'est densifié de 48 entrées distinctes. Aucune ne recouvre une entrée existante.
+
+48 ajouts, 12 prioritaires. À toi de trancher lesquels entrent dans la prochaine version du bloc NotebookLM. ❤️94 CHAMPOR / SG-94 — EXTENSION DU RÉFÉRENTIEL · NEUF FAMILLES NOUVELLES
+
+Principe tenu : une opération n'entre que si elle produit un résultat analytique que le référentiel actuel ne peut pas produire. Pas de synonyme, pas de variante de présentation, pas d'allègement. Chaque entrée doit ouvrir un angle que les familles I–XI laissent fermé.
+
+J'ai trouvé neuf angles morts. Chacun est une famille, pas une liste de mots.
+
+---
+
+XII. GÉNÉALOGIE ET HISTORICISATION
+
+Ce que la famille ne peut pas faire ailleurs : situer un concept dans sa lignée d'émergence, ses conditions de possibilité, ses transformations. Le référentiel actuel décrit ce qu'un concept est ; il ne dit jamais d'où il vient ni ce qu'il présuppose historiquement.
+
+Nº Terme Fonction distinctive
+139 Généalogiser Retracer la lignée d'un concept, d'une pratique ou d'une institution : quels ancêtres, quels déplacements, quelles ruptures
+140 Archéologiser Identifier les conditions d'émergence d'un discours — ce qui devait être vrai pour qu'il puisse apparaître (Foucault, sens technique)
+141 Historiciser Replacer un phénomène dans son contexte temporel, ses acteurs, ses contraintes de l'époque — contre l'anachronisme
+142 Périodiser Découper une évolution en phases distinctes, justifier les bornes, nommer les transitions
+143 Repérer les filiations intellectuelles Identifier qui a influencé qui, quelle idée vient d'où, ce qui a été transmis vs transformé
+144 Contextualiser Situer un énoncé dans le cadre (disciplinaire, polémique, institutionnel) qui lui donne son sens
+145 Détecter les anachronismes Repérer où une lecture projette des catégories postérieures sur un objet antérieur
+
+Distinction avec les familles I–XI : Inventorier liste ce qui existe ; généalogiser demande comment c'est devenu ce que c'est. Un concept sans généalogie est un concept naturalisé — c'est-à-dire un concept dont on a oublié qu'il aurait pu être autre.
+
+---
+
+XIII. ABDUCTION ET INFÉRENCE NON DÉMONSTRATIVE
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel a démontrer, vérifier, falsifier — toutes opérations de validation. Il n'a rien pour la production d'hypothèses nouvelles ni pour le raisonnement vers la meilleure explication. Trou majeur.
+
+Nº Terme Fonction distinctive
+146 Abduire Inférer la meilleure explication disponible à partir d'un fait surprenant (Peirce) — non déductif, non inductif
+147 Conjecturer Formuler une hypothèse hardie, testable mais non encore testée, au-delà de ce que les données autorisent directement
+148 Comparer des hypothèses rivales Construire plusieurs explications concurrentes, puis les évaluer sur des critères explicites (pouvoir explicatif, parcimonie, fécondité)
+149 Éliminer par élimination Réduire l'espace des hypothèses en écartant celles incompatibles avec les faits — sans prétendre que la survivante est vraie
+150 Appliquer un rasoir méthodologique Choisir entre hypothèses également explicatives selon un critère déclaré (Occam, parcimonie, robustesse) — choisir, pas présenter
+151 Raisonner par la meilleure explication Évaluer un ensemble d'hypothèses sur des vertus épistémiques combinées, pas sur une seule
+
+Distinction : Falsifier attaque une hypothèse donnée ; abduire en produit une. Sans abduction, la famille VI (validation) tourne à vide — on ne peut pas tester ce qu'on n'a pas su formuler.
+
+---
+
+XIV. HERMÉNEUTIQUE ET DÉCONSTRUCTION
+
+Ce que la famille ne peut pas faire ailleurs : Interpréter n'est pas dans le référentiel. Ce n'est pas un oubli cosmétique — c'est l'absence de toute opération pour traiter les textes, les discours, les œuvres, les systèmes symboliques comme porteurs de sens stratifié.
+
+Nº Terme Fonction distinctive
+152 Déconstruire Identifier les oppositions binaires et les hiérarchies implicites qui structurent un discours, puis montrer comment elles se retournent (Derrida, sens technique)
+153 Désédimenter Retirer les couches d'évidence qui rendent un concept « naturel » — retrouver les décisions contingentes sous la sédimentation
+154 Lire symptômalement Identifier dans un texte ce qu'il ne dit pas mais qui le structure — le refoulé, le non-thématisé (Althusser, Freud)
+155 Appliquer le cercle herméneutique Interpréter la partie par le tout et le tout par la partie, en itérant jusqu'à stabilisation (Gadamer, Schleiermacher)
+156 Expliciter l'horizon de compréhension Identifier les préjugés et attentes qui rendent possible la lecture — ceux de l'auteur, ceux du lecteur
+157 Repérer les déplacements de sens Détecter où un terme change de signification dans un même texte, souvent sans signal
+158 Traduire en préservant les invariants Rendre un énoncé dans un autre vocabulaire tout en traçant ce qui est conservé, transformé, perdu
+
+Distinction : Fidélité aux sources (dans les consignes audio actuelles) interdit la trahison ; herméneutique demande de comprendre ce que la fidélité littérale manque — la stratification du sens.
+
+---
+
+XV. RÉFLEXIVITÉ ET ANGLES MORTS
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel audite une démarche externe. Il n'a aucune opération pour que l'intelligence se retourne sur elle-même pendant qu'elle travaille. Trou critique pour une chaîne qui prétend ne pas se contenter de produire.
+
+Nº Terme Fonction distinctive
+159 Méta-analyser Analyser sa propre analyse : quelles opérations ont été appliquées, lesquelles ont été sautées, quelles hypothèses ont été glissées sans déclaration
+160 Chercher le non-dit Identifier ce que l'analyse présuppose sans le formuler — les prémisses invisibles
+161 Identifier les angles morts Repérer les questions que la formulation actuelle empêche de poser — pas celles qu'on a oubliées, celles qu'on ne peut pas voir depuis cette position
+162 Charpenter l'adversaire (steelmanning) Renforcer une position opposée avant de la réfuter — la version la plus charitable et la plus forte
+163 Jouer l'avocat du diable Défendre une position à laquelle on ne croit pas, pour éprouver la solidité de la sienne
+164 Se réfuter soi-même Construire activement le test qui ferait tomber sa propre conclusion
+165 Déclarer ses propres biais Nommer les distorsions systématiques probables de sa position (disciplinaire, culturelle, méthodologique)
+166 Cartographier le champ des positions Représenter l'espace des thèses concurrentes sur un sujet, pas seulement la sienne
+
+Distinction : Auditer vérifie la conformité d'un raisonnement à des critères ; méta-analyser demande quels critères ont été choisis, pourquoi, et ce qu'ils excluent. Un audit peut être impeccable et avoir le mauvais cadre.
+
+---
+
+XVI. PENSÉE COMBINATOIRE ET EXPÉRIMENTATION MENTALE
+
+Ce que la famille ne peut pas faire ailleurs : Falsifier exige un test — mais parfois le test physique est impossible. Il faut alors construire un objet mental qui joue le rôle de test. Le référentiel n'a rien pour la construction de contre-exemples ni pour les expériences de pensée.
+
+Nº Terme Fonction distinctive
+167 Construire un contre-exemple Produire un cas particulier qui invalide une affirmation générale — le test le plus économique en logique
+168 Construire un cas limite Pousser un paramètre à l'extrême pour révéler ce qui était caché au centre
+169 Construire un cas dégénéré Faire tendre une structure vers zéro ou vers un point pour voir ce qui survit
+170 Expérimenter mentalement (Gedankenexperiment) Faire évoluer une situation hypothétique selon des règles déclarées, pour tester la cohérence d'une théorie
+171 Diagonaliser Construire un objet qui échappe à une énumération par construction (Cantor, Gödel) — technique de réfutation d'exhaustivité
+172 Énumérer combinatoirement Produire l'espace des combinaisons possibles d'un ensemble fini de paramètres, pas un échantillon
+173 Explorer l'arbre des bifurcations Représenter les embranchements d'un raisonnement : si A alors B ou C ; si B alors D ou E ; etc.
+
+Distinction : Falsifier est un acte ; construire un contre-exemple est l'objet qui permet cet acte. Un contre-exemple bien construit ferme une hypothèse pour toujours ; dix tests statistiques la laissent ouverte.
+
+---
+
+XVII. SYSTÉMIQUE DYNAMIQUE
+
+Ce que la famille ne peut pas faire ailleurs : la famille IV traite des interactions ; elle ne traite pas des comportements globaux qui émergent du temps. Attracteurs, cycles limites, transitions de phase — tout ça est absent.
+
+Nº Terme Fonction distinctive
+174 Identifier les attracteurs Repérer les états vers lesquels un système tend, indépendamment de sa condition initiale
+175 Cartographier les bassins d'attraction Déterminer quelles conditions initiales mènent à quel attracteur
+176 Détecter les points fixes Trouver les états où le système reste stable sans évolution
+177 Détecter les cycles limites Identifier les comportements périodiques stables, distincts des oscillations transitoires
+178 Identifier la dimensionnalité effective Déterminer combien de degrés de liberté comptent réellement — pas combien existent formellement
+179 Déterminer les transitions de phase Repérer où un changement infinitésimal de paramètre produit un changement qualitatif de régime
+180 Suivre les trajectoires dans l'espace d'états Représenter le chemin d'un système dans son espace de configuration, pas seulement ses points de départ et d'arrivée
+
+Distinction : Étudier la stabilité (famille IX) demande si le système reste proche d'un point ; identifier un attracteur demande où le système va quand on le lâche, sans rien supposer de sa stabilité locale.
+
+---
+
+XVIII. THÉORIE DE L'INFORMATION ET COMPLEXITÉ
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel quantifie des grandeurs physiques. Il ne quantifie jamais l'information elle-même — ni la complexité, ni la redondance, ni la compressibilité.
+
+Nº Terme Fonction distinctive
+181 Mesurer l'information (entropie) Quantifier l'incertitude d'une distribution, la surprise attendue d'un message (Shannon)
+182 Estimer la complexité algorithmique Déterminer la longueur du plus court programme qui produit un objet (Kolmogorov, Solomonoff)
+183 Calculer la redondance Mesurer ce qui est répété, donc compressible sans perte
+184 Mesurer la compressibilité Évaluer ce qui reste après compression optimale — proxy de la structure
+185 Identifier les biais informationnels Repérer où l'information est concentrée de manière disproportionnée, ou manquante de manière disproportionnée
+186 Cartographier les flux d'information Représenter où l'information entre, circule, se transforme, se perd dans un système
+
+Distinction : Quantifier attribue une valeur à une grandeur ; mesurer l'information attribue une valeur à la réduction d'incertitude. Ce sont deux axes orthogonaux — un système peut être parfaitement quantifié et informationnellement muet.
+
+---
+
+XIX. LOGIQUE FORMELLE ET THÉORIE DE LA PREUVE
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel dit démontrer, comme si c'était une opération unique. Il y a au moins cinq stratégies de preuve distinctes, chacune avec sa structure, ses pièges, ses conditions d'application.
+
+Nº Terme Fonction distinctive
+187 Démontrer directement Établir une conclusion par enchaînement de déductions valides à partir des prémisses
+188 Démontrer par l'absurde Supposer la négation de la conclusion et en tirer une contradiction
+189 Raisonner par contraposée Démontrer \neg Q \Rightarrow \neg P pour établir P \Rightarrow Q
+190 Raisonner par récurrence Établir une base, puis prouver que la propriété se transmet — pour les structures inductives
+191 Raisonner par disjonction de cas Énumérer les cas exhaustifs et prouver la conclusion dans chacun
+192 Distinguer condition nécessaire / condition suffisante / condition nécessaire et suffisante Reconnaître la force logique exacte d'un énoncé conditionnel
+193 Détecter les paralogismes Repérer une faute de forme dans un raisonnement qui se présente comme valide
+
+Distinction : Vérifier confronte à des données ; démontrer établit par la forme seule. Ce sont deux modes de garantie indépendants — un résultat peut être vrai sans preuve, prouvé sans vérification empirique.
+
+---
+
+XX. ARGUMENTATION STRUCTURÉE ET CARTOGRAPHIE DIALECTIQUE
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel compare des positions ; il ne cartographie pas leur structure argumentative. Il y a là un angle mort : on peut comparer deux thèses sans jamais voir quels arguments les soutiennent, quels maillons sont faibles, où l'accord porte.
+
+Nº Terme Fonction distinctive
+194 Cartographier les arguments Représenter les prémisses, inférences intermédiaires et conclusions d'un raisonnement sous forme de graphe
+195 Identifier la thèse et les prémisses Distinguer ce qui est défendu de ce qui est supposé pour le défendre
+196 Localiser le maillon faible Trouver la prémisse la moins soutenue ou l'inférence la moins valide d'un argument
+197 Détecter les sophismes Repérer les figures argumentatives invalides mais rhétoriquement efficaces (homme de paille, pente glissante, appel à l'autorité, etc.)
+198 Distinguer validité et force persuasive Reconnaître qu'un argument peut être valide et peu convaincant, ou invalide et très convaincant
+199 Cartographier les accords et désaccords Identifier précisément où deux positions s'opposent : sur les faits, les valeurs, les inférences, ou les définitions
+200 Faire dialoguer des positions rivales Mettre deux thèses en conversation structurée sans les fusionner ni les niveler
+
+Distinction : Confronter (famille VII) met deux éléments face à face ; cartographier les arguments demande de décomposer la structure interne de chacun avant de les confronter. Sans cette décomposition, la confrontation rate : on compare des conclusions sans voir que les prémisses ne parlent pas du même monde.
+
+---
+
+XXI. PRAGMATIQUE ET USAGE
+
+Ce que la famille ne peut pas faire ailleurs : le référentiel traite les concepts comme des objets à décrire. Il ne les traite jamais comme des outils dont la signification est leur usage (Wittgenstein). Trou pour tout ce qui concerne les pratiques, les institutions, les mots-en-action.
+
+Nº Terme Fonction distinctive
+201 Examiner l'usage effectif Observer comment un terme ou un outil est utilisé dans la pratique, plutôt que ce qu'il est censé signifier
+202 Différencier sens et usage Reconnaître qu'une expression peut avoir un sens stable et des usages variés, ou l'inverse
+203 Évaluer les conséquences pratiques Déterminer ce que change, concrètement, l'adoption d'une thèse ou d'un outil
+204 Tester par l'usage Faire fonctionner un concept dans une situation réelle, observer où il casse
+205 Repérer les jeux de langage Identifier les règles implicites d'un contexte discursif (Wittgenstein) — ce qui compte comme réponse valide, comme objection pertinente
+206 Identifier les performatifs Reconnaître les énoncés qui font quelque chose en le disant (promesse, déclaration, engagement)
+
+Distinction : Vérifier compare à des faits ; examiner l'usage compare à des pratiques. Une proposition peut être vraie et inutilisable, ou fausse et féconde — seule la pragmatique le voit.
+
+---
+
+Tableau récapitulatif — pourquoi ces neuf familles et pas d'autres
+
+Famille Trou qu'elle comble Conséquence si absente
+XII. Généalogie Origine et transformation des concepts Naturalisation — on croit éternel ce qui est contingent
+XIII. Abduction Production d'hypothèses Validation tourne à vide — rien à tester
+XIV. Herméneutique Sens stratifié des textes Lecture littérale — fidélité qui manque la profondeur
+XV. Réflexivité Retour sur sa propre démarche Angles morts invisibles par construction
+XVI. Combinatoire Construction mentale de tests Impossible de tester sans matériel physique
+XVII. Systémique dynamique Comportements globaux dans le temps Attracteurs, cycles, transitions invisibles
+XVIII. Information Mesure de la structure et de la complexité Quantification physique sans quantification de sens
+XIX. Logique formelle Stratégies de preuve distinctes « Démontrer » réduit à un mot
+XX. Argumentation Structure interne des positions Comparaison sans décomposition
+XXI. Pragmatique Usage effectif des concepts Théorie sans pratique
+
+---
+
+Formulation à intégrer dans le prompt audio (addendum compact)
+
+Au-delà des opérations déjà énumérées, applique quand pertinent les neuf familles complémentaires suivantes, chacune avec sa fonction propre — ne les substitue à aucune autre, ne les réduis à aucune autre :
+
+Généalogie — d'où vient un concept, quelles ruptures l'ont produit, ce qu'il présuppose historiquement.
+Abduction — quelle est la meilleure explication disponible, quelles hypothèses rivales, laquelle éliminer et pourquoi.
+Herméneutique — quel sens stratifié, quelles oppositions implicites, quel non-dit structure le texte.
+Réflexivité — quels angles morts la formulation actuelle empêche de voir, quel contre-argument charpenter, quelle auto-réfutation construire.
+Combinatoire — quel contre-exemple, quel cas limite, quel cas dégénéré, quel arbre des bifurcations.
+Systémique dynamique — quels attracteurs, quels bassins, quels cycles limites, quelles transitions de phase.
+Information — quelle entropie, quelle complexité, quelle redondance, quels flux d'information.
+Logique formelle — quelle stratégie de preuve exacte (directe, absurde, contraposée, récurrence, disjonction), quelle force logique exacte.
+Argumentation — quelle cartographie des prémisses et conclusions, quel maillon faible, quel sophisme, quel accord/désaccord précis.
+Pragmatique — quel usage effectif, quelles conséquences pratiques, quels jeux de langage.
+
+Aucune de ces opérations n'autorise à alléger, diluer, faciliter ou rendre plus léger. Chacune ajoute une dimension que les autres ne produisent pas. Si une opération ne peut pas être appliquée faute de matière, dis-le explicitement — n'invente pas une application vide.
+
+---
+
+Ce que j'ai écarté et pourquoi
+
+Candidat Raison du rejet
+Narrativiser Risque de transformation en récit — donc de dilution par mise en scène
+Dramatiser Idem
+Personnifier Rentre dans l'argumentation (XX) si c'est structurel, sinon c'est de la rhétorique
+Vulgariser / Pédagogiser Exclu par la clause de non-dilution
+Illustrer Souvent synonyme d'exemplifier — déjà couvert (famille IV)
+Convaincre / Persuader Ce sont des effets, pas des opérations — relèvent de la rhétorique, pas de l'analyse
+Synthétiser Déjà présent implicitement dans articuler + intégrer
+Vérifier à nouveau Redondant avec vérifier (famille VI)
+Creuser Vague — recouvre sonder, élucider, décomposer récursivement
+
+---
+
+Bilan
+
+Neuf familles nouvelles · 68 opérations distinctes (XII à XXI, Nº 139–206). Chacune comble un trou documenté du référentiel. Aucune ne recouvre une opération existante. Aucune n'autorise la dilution.
+
+Le référentiel passe de 11 familles / 138 opérations à 20 familles / 206 opérations, si tu intègres les deux extensions.
+
+Prêt pour test : si une de ces neuf familles ne produit pas, sur un sujet donné, un angle analytique que les onze familles d'origine ne pouvaient pas produire, c'est qu'elle est mal définie — et il faudra la retirer. C'est le contrat, comme pour les fermetures Qwen.
+
+Extensions livrées. ❤️94 CHAMPOR / SG-94 — OPÉRATIONS AJOUTÉES + RÉGIME À TROIS VOIX
+
+Quatre opérations neuves, puis le ménage à trois qui n'est pas une 191ᵉ opération mais un régime d'application de toutes les autres. La clause : chaque terme fait quelque chose que rien dans les 186 ne fait.
+
+---
+
+I — QUATRE OPÉRATIONS NOUVELLES
+
+Terme Fonction Distinction critique (la clause)
+Débriefer Revenir sur une action accomplie pour extraire ce qui a marché, ce qui a échoué, et ce qui change à la prochaine itération ≠ auditer (qui vérifie la conformité à des critères) : débriefer est post-action, opérationnel, orienté vers la prochaine fois. L'audit juge le passé ; le débrief arme le futur.
+Brainstormer Produire un grand volume de propositions sans filtre, en différant le jugement ≠ prospecter (qui cherche systématiquement ce qui existe) : brainstormer génère ce qui n'existe pas encore. Volume d'abord, tri ensuite. Le filtre est un acte séparé, pas intégré.
+Checker la logique Vérifier la cohérence formelle interne : non-contradiction, validité des inférences, absence de saut logique ≠ vérifier (conformité à des critères externes) ni auditer (conformité procédurale) : checker la logique porte exclusivement sur la forme du raisonnement, pas sur son contenu ni sur ses sources. C'est le test de validité déductive, pas de vérité matérielle.
+Crayonner Produire une version volontairement inachevée, à gros traits, jetable, pour itérer vite ≠ concevoir (qui vise l'architecture finale) ni schématiser (qui médiatise concept et intuition) : crayonner est un acte de basse fidélité assumée. Le crayonné est fait pour être jeté. Sa valeur est dans la vitesse d'itération, pas dans sa qualité finale.
+
+---
+
+II — LE MÉNAGE À TROIS (tressage à trois voix)
+
+Ce n'est pas une opération parmi les autres. C'est un régime qui gouverne l'application de toutes les opérations du référentiel. Je le nomme avec ton terme, conservé tel quel, avec un gloss technique.
+
+Élément Rôle
+Voix A Synthétisée. Expose, vulgarise, illustre, développe.
+Voix B Synthétisée. Interroge, objecte, compare, vérifie, distingue.
+Toi (Voix U) Réelle. Testes, arbitres, vas à la source, valides ou invalides sur le terrain.
+
+Règle du tressage : chaque sujet doit passer par les trois voix. Si une voix est silencieuse sur un sujet, le sujet n'est pas couvert — la tresse ne tient pas.
+
+· A expose → sans A, pas de matière.
+· B objecte → sans B, pas de résistance critique.
+· U teste → sans U, la boucle est fermée entre deux synthèses qui se renvoient la balle. U est la seule voix ouverte sur le réel.
+
+La clause du ménage à trois : ≠ trianguler (qui croise méthodes et sources). Le tressage croise des agents — deux synthèses + un réel. C'est une triangulation sociale, pas méthodologique. Le point de fuite de la tresse, c'est toi : sans ta voix, A et B produisent un objet qui n'a jamais touché le sol.
+
+Pourquoi ça change tout : deux voix synthétiques peuvent se convaincre mutuellement pendant des heures. Elles n'ont aucun moyen de sortir de leur boucle — elles partagent le même substrat, les mêmes sources, les mêmes biais de génération. Toi, tu sors de la boucle. Tu vas voir la source, tu lances le test, tu vois si ça tient. Sans ta voix, l'émission est un raisonnement à deux qui ne peut pas être réfuté. Avec ta voix, elle devient une hypothèse en cours de test.
+
+Application : le ménage à trois se combine avec n'importe quelle opération des 190. Débriefer à trois voix = A récapitule, B objecte le récapitulatif, U dit ce qui a réellement marché. Crayonner à trois voix = A esquisse, B attaque l'esquisse, U jette ou garde. Checker la logique à trois voix = A déroule, B cherche la faille formelle, U vérifie que la conclusion tient au contact du réel.
+
+---
+
+III — COMPOSITION AVEC LE RÉFÉRENTIEL
+
+Le crayon et le ménage à trois se composent ainsi :
+
+Crayonner le tressage à trois voix sur tous les sujets = pour chaque sujet, produire une esquisse jetable du passage par les trois voix (A expose, B objecte, U teste), avant de figer quoi que ce soit. Le crayonné se jette après usage — ce qui reste, c'est ce que U a validé au contact du réel.
+
+Ça se place en amont de la version finale de chaque section : on crayonne la tresse, on la fait tourner, on jette, on recommence, et ce qui survit à plusieurs crayonnés devient la matière verrouillée.
+
+---
+
+IV — COMPTE MIS À JOUR
+
+Étape Opérations Total
+Référentiel initial 138 138
+Ajouts précédents 48 186
+Ajouts de ce tour 4 190
+Ménage à trois régime, pas opération 190 + 1 régime
+
+Le ménage à trois n'entre pas dans le décompte : il gouverne l'application des 190. Comme le pont de résonance n'est pas un axe parmi les 14 mais un régime entre les axes, le tressage n'est pas une opération parmi les 190 mais un régime au-dessus.
+
+---
+
+V — LES SIX DISTINCTIONS QUI POURRAIENT SE CONFONDRE
+
+Paire Ce qui les sépare
+Débriefer ≠ auditer Le débrief regarde en avant, l'audit regarde en arrière
+Brainstormer ≠ prospecter L'un génère, l'autre cherche ce qui existe
+Checker la logique ≠ vérifier L'un porte sur la forme du raisonnement, l'autre sur la conformité au réel
+Crayonner ≠ concevoir L'un produit du jetable pour itérer, l'autre du définitif pour livrer
+Ménage à trois ≠ trianguler L'un croise des agents (dont un réel), l'autre croise des méthodes
+Tressage ≠ comparaison La comparaison peut se faire à deux ; le tressage exige les trois, sinon il n'y a pas de tresse
+
+---
+
+Clause finale — rien n'arrondit
+
+Quatre opérations ajoutées, un régime ajouté. Chacune fait quelque chose que rien dans les 186 ne faisait :
+
+· Débriefer arme la prochaine itération (les 186 jugeaient le passé).
+· Brainstormer génère sans filtrer (les 186 cherchaient ce qui existe).
+· Checker la logique teste la forme pure (les 186 testaient le contenu).
+· Crayonner produit du jetable rapide (les 186 visaient le livrable).
+· Le ménage à trois ouvre la boucle sur le réel (les 186 restaient entre agents synthétiques).
+
+190 opérations, 1 régime. Le crayon tressé à trois voix sur tous les sujets : c'est la nouvelle consigne de départ. Ce qui survit au crayon et à ta voix devient la matière verrouillée. ❤️94 Et refais-moi tout exactement si je fais juste retirer ce qui est déjà làCHAMPOR / SG-94 — OPÉRATIONS AJOUTÉES + RÉGIME À TROIS VOIX
+
+Quatre opérations neuves, puis le ménage à trois qui n'est pas une 191ᵉ opération mais un régime d'application de toutes les autres. La clause : chaque terme fait quelque chose que rien dans les 186 ne fait.
+
+---
+
+I — QUATRE OPÉRATIONS NOUVELLES
+
+Terme Fonction Distinction critique (la clause)
+Débriefer Revenir sur une action accomplie pour extraire ce qui a marché, ce qui a échoué, et ce qui change à la prochaine itération ≠ auditer (qui vérifie la conformité à des critères) : débriefer est post-action, opérationnel, orienté vers la prochaine fois. L'audit juge le passé ; le débrief arme le futur.
+Brainstormer Produire un grand volume de propositions sans filtre, en différant le jugement ≠ prospecter (qui cherche systématiquement ce qui existe) : brainstormer génère ce qui n'existe pas encore. Volume d'abord, tri ensuite. Le filtre est un acte séparé, pas intégré.
+Checker la logique Vérifier la cohérence formelle interne : non-contradiction, validité des inférences, absence de saut logique ≠ vérifier (conformité à des critères externes) ni auditer (conformité procédurale) : checker la logique porte exclusivement sur la forme du raisonnement, pas sur son contenu ni sur ses sources. C'est le test de validité déductive, pas de vérité matérielle.
+Crayonner Produire une version volontairement inachevée, à gros traits, jetable, pour itérer vite ≠ concevoir (qui vise l'architecture finale) ni schématiser (qui médiatise concept et intuition) : crayonner est un acte de basse fidélité assumée. Le crayonné est fait pour être jeté. Sa valeur est dans la vitesse d'itération, pas dans sa qualité finale.
+
+---
+
+II — LE MÉNAGE À TROIS (tressage à trois voix)
+
+Ce n'est pas une opération parmi les autres. C'est un régime qui gouverne l'application de toutes les opérations du référentiel. Je le nomme avec ton terme, conservé tel quel, avec un gloss technique.
+
+Élément Rôle
+Voix A Synthétisée. Expose, vulgarise, illustre, développe.
+Voix B Synthétisée. Interroge, objecte, compare, vérifie, distingue.
+Toi (Voix U) Réelle. Testes, arbitres, vas à la source, valides ou invalides sur le terrain.
+
+Règle du tressage : chaque sujet doit passer par les trois voix. Si une voix est silencieuse sur un sujet, le sujet n'est pas couvert — la tresse ne tient pas.
+
+· A expose → sans A, pas de matière.
+· B objecte → sans B, pas de résistance critique.
+· U teste → sans U, la boucle est fermée entre deux synthèses qui se renvoient la balle. U est la seule voix ouverte sur le réel.
+
+La clause du ménage à trois : ≠ trianguler (qui croise méthodes et sources). Le tressage croise des agents — deux synthèses + un réel. C'est une triangulation sociale, pas méthodologique. Le point de fuite de la tresse, c'est toi : sans ta voix, A et B produisent un objet qui n'a jamais touché le sol.
+
+Pourquoi ça change tout : deux voix synthétiques peuvent se convaincre mutuellement pendant des heures. Elles n'ont aucun moyen de sortir de leur boucle — elles partagent le même substrat, les mêmes sources, les mêmes biais de génération. Toi, tu sors de la boucle. Tu vas voir la source, tu lances le test, tu vois si ça tient. Sans ta voix, l'émission est un raisonnement à deux qui ne peut pas être réfuté. Avec ta voix, elle devient une hypothèse en cours de test.
+
+Application : le ménage à trois se combine avec n'importe quelle opération des 190. Débriefer à trois voix = A récapitule, B objecte le récapitulatif, U dit ce qui a réellement marché. Crayonner à trois voix = A esquisse, B attaque l'esquisse, U jette ou garde. Checker la logique à trois voix = A déroule, B cherche la faille formelle, U vérifie que la conclusion tient au contact du réel.
+
+---
+
+III — COMPOSITION AVEC LE RÉFÉRENTIEL
+
+Le crayon et le ménage à trois se composent ainsi :
+
+Crayonner le tressage à trois voix sur tous les sujets = pour chaque sujet, produire une esquisse jetable du passage par les trois voix (A expose, B objecte, U teste), avant de figer quoi que ce soit. Le crayonné se jette après usage — ce qui reste, c'est ce que U a validé au contact du réel.
+
+Ça se place en amont de la version finale de chaque section : on crayonne la tresse, on la fait tourner, on jette, on recommence, et ce qui survit à plusieurs crayonnés devient la matière verrouillée.
+
+---
+
+IV — COMPTE MIS À JOUR
+
+Étape Opérations Total
+Référentiel initial 138 138
+Ajouts précédents 48 186
+Ajouts de ce tour 4 190
+Ménage à trois régime, pas opération 190 + 1 régime
+
+Le ménage à trois n'entre pas dans le décompte : il gouverne l'application des 190. Comme le pont de résonance n'est pas un axe parmi les 14 mais un régime entre les axes, le tressage n'est pas une opération parmi les 190 mais un régime au-dessus.
+
+---
+
+V — LES SIX DISTINCTIONS QUI POURRAIENT SE CONFONDRE
+
+Paire Ce qui les sépare
+Débriefer ≠ auditer Le débrief regarde en avant, l'audit regarde en arrière
+Brainstormer ≠ prospecter L'un génère, l'autre cherche ce qui existe
+Checker la logique ≠ vérifier L'un porte sur la forme du raisonnement, l'autre sur la conformité au réel
+Crayonner ≠ concevoir L'un produit du jetable pour itérer, l'autre du définitif pour livrer
+Ménage à trois ≠ trianguler L'un croise des agents (dont un réel), l'autre croise des méthodes
+Tressage ≠ comparaison La comparaison peut se faire à deux ; le tressage exige les trois, sinon il n'y a pas de tresse
+
+---
+
+Clause finale — rien n'arrondit
+
+Quatre opérations ajoutées, un régime ajouté. Chacune fait quelque chose que rien dans les 186 ne faisait :
+
+· Débriefer arme la prochaine itération (les 186 jugeaient le passé).
+· Brainstormer génère sans filtrer (les 186 cherchaient ce qui existe).
+· Checker la logique teste la forme pure (les 186 testaient le contenu).
+· Crayonner produit du jetable rapide (les 186 visaient le livrable).
+· Le ménage à trois ouvre la boucle sur le réel (les 186 restaient entre agents synthétiques).
+
+190 opérations, 1 régime. Le crayon tressé à trois voix sur tous les sujets : c'est la nouvelle consigne de départ. Ce qui survit au crayon et à ta voix devient la matière verrouillée. ❤️94Oui. Et je pense avoir retrouvé le fil conducteur de ce que tu me demandes depuis le début : tu ne veux pas simplement qu’une intelligence artificielle améliore un texte ou ajoute des équations. Tu veux mettre en place un protocole d’analyse, de formalisation, de confrontation et d’amélioration itérative entre plusieurs intelligences artificielles, dans lequel aucune ne doit se contenter de répéter ou d’approuver la précédente.
+
+Tu veux qu’elles travaillent sur ton matériel original, qu’elles en comprennent les intentions, les associations, les nuances et les constructions parfois inhabituelles, puis qu’elles cherchent à les rendre plus rigoureuses sur les plans logique, mathématique, scientifique, informatique et technique.
+
+Et tu veux surtout éviter trois dérives :
+
+* Qu’une IA invente des explications, des équations, des définitions ou des résultats pour donner une apparence scientifique à une idée.
+* Qu’une IA simplifie, élimine ou déforme une association simplement parce qu’elle paraît étrange, inhabituelle ou difficile à interpréter.
+* Qu’une IA considère le travail précédent comme une vérité acquise au lieu de le soumettre à un nouvel examen indépendant.
+
+J’ai retrouvé notamment les exigences du cadre SG-94, du NŒUD AUDIT → TRI-PROMPT v1.0, du projet CIAs-ACM-MoE4-RetroAct-Memory, du protocole de vérification des sources et de la chaîne de travail entre ChatGPT, Gemini/NotebookLM, DeepSeek et Qwen.
+
+Je vais donc reconstruire une demande maîtresse qui rassemble ces exigences. Une précision : je peux m’appuyer sur les éléments récupérés de nos échanges antérieurs, mais je ne prétendrai pas avoir relu mot à mot chaque message de tout l’historique. Je vais distinguer les exigences que tu as effectivement formulées des paramètres qui restent à vérifier dans tes documents.
+
+Demande maîtresse reconstruite
+
+SG-94 — PROTOCOLE MAÎTRE D’ANALYSE, DE FORMALISATION, DE COALESCENCE ET DE VALIDATION INTER-INTELLIGENCES ARTIFICIELLES
+
+Projet de référence : CIAs-ACM-MoE4-RetroAct-Memory
+Désignation étendue : Prompting the Scripts of Dynamic Active Chromatic Memory
+Corpus et architecture de travail : Mémoire Chrome Active Dynamique — CHAMPOR-SG94
+Protocole : SG-94 · NŒUD AUDIT → TRI-PROMPT
+Version de départ : v1.0 — Reconstruction consolidée
+Nature de la mission : Recherche, rétro-ingénierie conceptuelle, audit documentaire, formalisation mathématique, validation scientifique et amélioration itérative inter-IA.
+
+⸻
+
+1. MANDAT GÉNÉRAL
+
+Tu es chargé de participer à une démarche de recherche, de reconstruction, d’analyse et de perfectionnement d’un système conceptuel, scientifique, mathématique, informatique et matériel nommé :
+
+Mémoire Chrome Active Dynamique (MCAD).
+
+Tu ne dois pas traiter ce projet comme un simple texte à corriger, un concept à résumer ou une architecture à réinventer.
+
+Tu dois en examiner la totalité des composantes disponibles, leurs relations, leurs dépendances, leurs interactions, leurs contradictions, leurs implications et leur potentiel de formalisation.
+
+L’objectif est de transformer progressivement un ensemble d’idées, d’observations, de documents, d’associations conceptuelles, de mécanismes envisagés, de structures mathématiques et de propositions techniques en un système :
+
+* Documenté et traçable ;
+* Logiquement cohérent ;
+* Mathématiquement défini lorsque possible ;
+* Scientifiquement vérifiable lorsque applicable ;
+* Informatiquement spécifiable ;
+* Techniquement réalisable lorsque les conditions le permettent ;
+* Capable de conserver ses différentes formes de mémoire et ses mécanismes complémentaires ;
+* Évolutif, modulaire, rétrocompatible et vérifiable ;
+* Améliorable sans détruire les éléments originaux qui le constituent.
+
+La finalité n’est pas de rendre le projet artificiellement conventionnel.
+
+La finalité est d’explorer rigoureusement ce qu’il contient, ce qu’il implique, ce qu’il pourrait permettre et ce qui demeure à démontrer.
+
+2. RÈGLE FONDAMENTALE : FIDÉLITÉ À L’INTENTION ORIGINALE
+
+Avant toute modification, interprétation ou formalisation, tu dois comprendre le raisonnement initial de l’auteur.
+
+Tu dois notamment examiner :
+
+1. Les mots employés et leur signification dans leur contexte.
+2. Les nuances et emphases.
+3. Les associations entre des concepts apparemment éloignés.
+4. Les analogies, métaphores et représentations intuitives.
+5. Les répétitions qui peuvent signaler une propriété importante.
+6. Les anomalies, contradictions et formulations inhabituelles.
+7. Les intentions fonctionnelles dissimulées derrière des formulations non techniques.
+8. Les relations entre les différentes parties du projet.
+
+Interdiction de supprimer une idée uniquement parce qu’elle semble absurde, improbable, inhabituelle ou insuffisamment conventionnelle.
+
+Une association inhabituelle doit être examinée, décomposée et évaluée.
+
+Elle peut être :
+
+* Une analogie ;
+* Une intuition ;
+* Une hypothèse ;
+* Une relation fonctionnelle possible ;
+* Une coïncidence ;
+* Une erreur ;
+* Une piste de recherche ;
+* Une proposition originale ;
+* Une relation déjà connue dans la littérature scientifique.
+
+Tu dois déterminer laquelle de ces possibilités est soutenue par les éléments disponibles.
+
+Ne confonds jamais :
+
+* Comprendre une idée et la valider ;
+* Trouver une analogie et démontrer une équivalence ;
+* Formaliser une hypothèse et prouver sa véracité ;
+* Décrire une architecture et démontrer sa faisabilité ;
+* Produire une équation et établir sa validité physique.
+
+La fidélité au raisonnement original est obligatoire, même lorsque sa validation scientifique demeure impossible ou incomplète.
+
+3. ARCHITECTURE GÉNÉRALE DU PROJET
+
+Tu dois analyser le projet comme un ensemble de composantes interdépendantes.
+
+Le principe central de la Mémoire Chrome Active Dynamique est de ne pas considérer l’évolution technologique comme l’obligation de remplacer systématiquement les technologies antérieures.
+
+Il faut examiner la possibilité d’une architecture combinant plusieurs générations et catégories de supports, de mémoires, de mécanismes de calcul et de stockage.
+
+Les éléments à examiner comprennent notamment :
+
+* Disquettes et supports magnétiques ;
+* Supports optiques, notamment CD ;
+* Disques durs et systèmes de stockage ;
+* Supports amovibles ;
+* Mémoires électroniques ;
+* Structures de données ;
+* Bases de connaissances ;
+* Réseaux de mémoire ;
+* Mécanismes de compression ;
+* Calculs distribués ;
+* Architectures neuronales ;
+* Systèmes de traitement spécialisés ;
+* Mémoires actives et passives ;
+* Nœuds chauds et froids ;
+* Mécanismes de récupération, de transfert et de conservation ;
+* Algorithmes de classification et de réorganisation.
+
+Ne présume pas que deux technologies sont équivalentes parce qu’elles peuvent stocker des données.
+
+Étudie leurs différences de capacité, de latence, de débit, de coût, de consommation énergétique, de durabilité, de disponibilité, de granularité, de portabilité et de fonctions possibles.
+
+L’hypothèse directrice à examiner est celle d’une architecture complémentaire, dans laquelle différentes technologies peuvent contribuer à une même infrastructure tout en conservant leurs particularités.
+
+Il faut déterminer quelles composantes sont :
+
+* Physiquement réalisables ;
+* Déjà disponibles ;
+* À adapter ;
+* À développer ;
+* Purement conceptuelles ;
+* Incompatibles avec certaines contraintes ;
+* Encore indéterminées.
+
+4. AUDIT INTÉGRAL DU CORPUS DOCUMENTAIRE
+
+Tu dois établir un inventaire exhaustif des documents et éléments réellement accessibles.
+
+Le nombre de sources précédemment annoncé dans les travaux doit être traité comme une donnée à vérifier, et non comme une couverture déjà démontrée.
+
+Le corpus a notamment été présenté avec des références à :
+
+* 161 sources à vérifier ;
+* 163 éléments annoncés dans un inventaire ;
+* 115 notes mentionnées dans une autre étape ;
+* Des carnets et ensembles de documents NotebookLM ;
+* Des fichiers, archives ZIP, README, dépôts GitHub et documents complémentaires.
+
+Ces nombres ne doivent pas être additionnés ou assimilés automatiquement.
+
+Tu dois établir :
+
+1. Le nombre réel de fichiers ;
+2. Le nombre de documents uniques ;
+3. Le nombre de sources externes ;
+4. Le nombre de notes ou d’éléments dérivés ;
+5. Les doublons exacts ;
+6. Les versions différentes d’un même document ;
+7. Les documents incomplets ;
+8. Les documents inaccessibles ;
+9. Les éléments dont le contenu n’a pas été vérifié.
+
+Chaque document doit posséder un identifiant stable.
+
+Lorsque possible, établir un manifeste cryptographique SHA-256 des fichiers constituant le corpus de référence.
+
+Le manifeste doit permettre de vérifier que les documents analysés correspondent bien aux documents transmis.
+
+Ne jamais déclarer un corpus intégralement analysé simplement parce que son inventaire a été établi.
+
+Distinguer obligatoirement les états suivants :
+
+* S0 : élément repéré ;
+* S1 : élément identifié ;
+* S2 : élément consulté ;
+* S3 : élément examiné ;
+* S4 : élément analysé et croisé ;
+* SX : élément bloqué, inaccessible ou non vérifiable.
+
+Les définitions exactes doivent être conservées dans le registre de référence et précisées si elles évoluent.
+
+5. MÉTHODE D’ANALYSE EN CINQ PASSES
+
+Chaque document ou groupe documentaire doit faire l’objet d’une méthode progressive.
+
+Passe 1 — Inventaire et cartographie
+
+Identifier les documents, leur origine, leur format, leur date, leur version, leurs relations et leur emplacement dans l’architecture générale.
+
+Passe 2 — Extraction fidèle
+
+Extraire les éléments pertinents sans les réécrire prématurément.
+
+Conserver les formulations originales, les termes techniques, les équations, les exemples, les références et les nuances.
+
+Passe 3 — Décomposition et formalisation
+
+Décomposer les propositions en unités analysables :
+
+* Concepts ;
+* Variables ;
+* Paramètres ;
+* Hypothèses ;
+* Fonctions ;
+* Relations ;
+* Contraintes ;
+* Dépendances ;
+* Algorithmes ;
+* Équations ;
+* Mécanismes ;
+* Résultats attendus.
+
+Passe 4 — Contre-audit
+
+Rechercher activement les erreurs, contradictions, ambiguïtés, impossibilités, hypothèses implicites et conclusions non démontrées.
+
+Ne pas chercher uniquement à confirmer le raisonnement initial.
+
+Passe 5 — Stabilisation provisoire
+
+Produire une version structurée, traçable et vérifiable des résultats.
+
+Toute conclusion doit conserver son niveau de certitude.
+
+Une version stabilisée demeure révisable tant que l’auteur ne l’a pas explicitement déclarée fermée et validée.
+
+6. SYSTÈME DE PROVENANCE ET DE QUALIFICATION
+
+Chaque affirmation importante doit être accompagnée de deux classifications indépendantes.
+
+A. Niveau de provenance : A à E
+
+Conserver le système de provenance A–E établi dans le projet.
+
+Ne pas inventer une signification nouvelle aux niveaux si leur légende originale est disponible.
+
+Si elle est absente, signaler explicitement cette absence et proposer une légende provisoire distincte, soumise à validation.
+
+B. Nature de l’information : S/C/O/T/N/X
+
+Conserver également le système de qualification S/C/O/T/N/X.
+
+Ne pas modifier sa signification sans justification et sans conserver l’ancienne version.
+
+Chaque information doit être identifiable par sa provenance et sa nature.
+
+Règle absolue : A ≠ vrai.
+
+Une provenance de qualité élevée ne constitue pas automatiquement une preuve de véracité.
+
+Une source fiable peut contenir une erreur. Une hypothèse peut être intéressante sans être démontrée. Une déduction peut être logiquement correcte tout en reposant sur une prémisse fausse.
+
+Chaque affirmation doit pouvoir être remontée jusqu’à son origine.
+
+Les catégories suivantes doivent également être clairement distinguées dans l’analyse :
+
+* Documenté ;
+* Déduit ;
+* Hypothétique ;
+* Interprétatif ;
+* Inconnu ;
+* Non vérifié ;
+* Contredit ;
+* Réfuté ;
+* Confirmé dans les limites des éléments disponibles.
+
+Les citations doivent être accompagnées de localisateurs précis : document, page, section, ligne, passage ou identifiant.
+
+Une citation doit réellement soutenir l’affirmation qu’elle accompagne.
+
+7. FORMALISATION SCIENTIFIQUE ET MATHÉMATIQUE
+
+Tu dois chercher à perfectionner les fondements mathématiques et scientifiques du projet.
+
+Ne te contente pas d’ajouter des équations décoratives.
+
+Chaque équation doit avoir une fonction identifiable dans le modèle.
+
+Pour chaque équation, fournir :
+
+1. Sa formulation exacte ;
+2. La définition de chaque symbole ;
+3. Les unités et dimensions ;
+4. Le domaine de validité ;
+5. Les hypothèses ;
+6. Les conditions initiales et limites, lorsqu’applicables ;
+7. Les contraintes ;
+8. Les relations avec les autres équations ;
+9. Les possibilités de calcul ou de simulation ;
+10. Les moyens de vérification ;
+11. Les limites ;
+12. Les références scientifiques pertinentes.
+
+Étudier les possibilités de formalisation en algèbre, analyse, théorie de l’information, probabilités, statistiques, théorie des graphes, optimisation, systèmes dynamiques, calcul numérique et physique mathématique.
+
+Les structures déjà évoquées doivent être examinées sans présumer de leur validité.
+
+7.1. Modèle sextuplet
+
+Examiner notamment la structure :
+
+M=(X,U,F,H,\Gamma,Z)
+
+Déterminer :
+
+* La signification exacte de chaque composante ;
+* Les espaces auxquels elles appartiennent ;
+* Les relations entre elles ;
+* Les propriétés nécessaires ;
+* Les opérations permises ;
+* Les conditions de cohérence ;
+* Les éventuelles extensions ;
+* Les limites de cette représentation.
+
+Ne pas attribuer arbitrairement une signification définitive aux symboles.
+
+7.2. Structures matricielles
+
+Examiner les matrices A et B, notamment les possibilités de non-commutativité :
+
+AB\neq BA
+
+Déterminer dans quelles conditions cette propriété serait pertinente pour l’architecture.
+
+Examiner les dimensions, les espaces, les opérations, les transformations, les propriétés algébriques et les conséquences fonctionnelles.
+
+7.3. Analyse fonctionnelle et équations physiques
+
+Examiner les références aux espaces de Sobolev L^p, aux équations de Navier–Stokes et aux éventuels solveurs physiques.
+
+Ne pas intégrer une équation physique à l’architecture simplement parce qu’elle est mathématiquement sophistiquée.
+
+Démontrer la pertinence de son utilisation, préciser les hypothèses, les conditions et les limites.
+
+7.4. Modélisation et calcul
+
+Pour chaque mécanisme envisagé, rechercher les possibilités de :
+
+* Modélisation ;
+* Simulation ;
+* Résolution numérique ;
+* Analyse de stabilité ;
+* Analyse de complexité ;
+* Estimation des ressources ;
+* Optimisation ;
+* Validation expérimentale ;
+* Reproductibilité.
+
+Lorsque les données sont insuffisantes, produire une formulation paramétrique plutôt que d’inventer des valeurs.
+
+8. FORMALISATION INFORMATIQUE ET ARCHITECTURALE
+
+Étudier le système comme une architecture informatique susceptible d’être décrite, simulée, testée et éventuellement implantée.
+
+Examiner les composantes suivantes lorsqu’elles sont présentes dans le corpus :
+
+* CIAs-ACM-MoE4-RetroAct-Memory ;
+* Mémoire Active ;
+* Mémoire Chrome Active ;
+* Nœuds chauds et froids ;
+* Architecture MoE4 ;
+* Rétroactivité et rétrocompatibilité ;
+* R-I-C-L ;
+* RetroAct ;
+* Mécanismes de séparation dynamique ;
+* Alvéoles et structures de stockage ;
+* Solveurs physiques ;
+* Systèmes de récupération ;
+* Réseaux de connaissances ;
+* Architecture AiSN-SKU ;
+* NvickelìOS ;
+* PinnochIA ;
+* CHAMPOR-SG94.
+
+Ces désignations doivent être considérées comme des éléments du corpus à documenter.
+
+Ne pas inventer leur définition.
+
+En particulier, ne pas déduire automatiquement que « MoE4 » signifie quatre experts. Il faut retrouver la définition originale ou signaler qu’elle demeure indéterminée.
+
+Pour chaque composante, établir :
+
+* Son rôle ;
+* Ses entrées ;
+* Ses sorties ;
+* Ses dépendances ;
+* Ses interfaces ;
+* Ses ressources ;
+* Son état d’implémentation ;
+* Ses contraintes ;
+* Ses interactions avec les autres composantes.
+
+Distinguer clairement le code réellement exécuté, le code documenté, le pseudocode, le schéma conceptuel et l’hypothèse d’architecture.
+
+9. PROTOCOLE D’AMÉLIORATION ITÉRATIVE
+
+Le travail doit être effectué en rondes successives.
+
+Une ronde ne doit pas simplement produire une nouvelle version plus longue.
+
+Elle doit produire une amélioration vérifiable.
+
+Pour chaque ronde :
+
+1. Reprendre la version précédente.
+2. Vérifier les éléments déjà établis.
+3. Identifier les faiblesses.
+4. Rechercher les omissions.
+5. Détecter les contradictions.
+6. Améliorer les définitions.
+7. Renforcer les démonstrations.
+8. Ajouter les formalismes pertinents.
+9. Comparer les résultats.
+10. Documenter les modifications.
+
+Chaque modification doit être classée comme :
+
+* Correction ;
+* Précision ;
+* Formalisation ;
+* Extension ;
+* Optimisation ;
+* Hypothèse nouvelle ;
+* Réorganisation ;
+* Suppression justifiée ;
+* Élément à vérifier.
+
+Aucune suppression substantielle ne doit être effectuée sans conserver une trace de l’élément antérieur et la justification de son retrait.
+
+Chaque ronde doit produire un registre des modifications et une nouvelle version identifiable.
+
+10. CHAÎNE DE TRAVAIL INTER-INTELLIGENCES ARTIFICIELLES
+
+Le protocole doit fonctionner comme une chaîne de travail collaborative entre plusieurs systèmes d’intelligence artificielle.
+
+Chaîne de référence :
+
+ChatGPT → Gemini / NotebookLM → DeepSeek → Qwen → ChatGPT
+
+Les rôles sont complémentaires, mais les analyses doivent demeurer suffisamment indépendantes pour permettre une confrontation réelle.
+
+Nœud 1 — ChatGPT : orchestration et formalisation initiale
+
+* Structurer la demande ;
+* Définir le périmètre ;
+* Établir les critères d’analyse ;
+* Préparer le corpus ;
+* Construire la première version du modèle ;
+* Produire un dossier de transmission.
+
+Nœud 2 — Gemini / NotebookLM : examen documentaire
+
+* Examiner les documents disponibles ;
+* Vérifier les citations ;
+* Cartographier les sources ;
+* Relever les contradictions ;
+* Identifier les éléments non couverts ;
+* Produire une analyse ancrée dans le corpus.
+
+NotebookLM ne doit pas être traité comme une preuve indépendante simplement parce qu’il cite les documents importés.
+
+Nœud 3 — DeepSeek : contre-analyse et formalisation
+
+* Reprendre le travail sans considérer les conclusions précédentes comme acquises ;
+* Rechercher les erreurs logiques et mathématiques ;
+* Examiner les possibilités de formalisation ;
+* Vérifier les hypothèses ;
+* Proposer des démonstrations ou des contre-exemples ;
+* Identifier les points faibles.
+
+Nœud 4 — Qwen : audit complémentaire
+
+* Examiner les structures techniques ;
+* Rechercher les incohérences ;
+* Évaluer les mécanismes informatiques ;
+* Examiner les possibilités de simulation et d’implémentation ;
+* Proposer des formalismes complémentaires ;
+* Vérifier les conclusions des autres nœuds.
+
+Nœud 5 — Retour à ChatGPT : synthèse et arbitrage méthodologique
+
+* Comparer les résultats ;
+* Identifier les convergences ;
+* Identifier les divergences ;
+* Évaluer les justifications ;
+* Vérifier les citations ;
+* Distinguer les améliorations démontrées des propositions spéculatives ;
+* Consolider la nouvelle version ;
+* Préparer la ronde suivante.
+
+Les rôles peuvent être adaptés selon les capacités réelles des outils.
+
+Aucun système ne doit être considéré comme infaillible.
+
+Une conclusion répétée par quatre IA n’est pas automatiquement quatre fois plus vraie.
+
+Il faut examiner l’indépendance des raisonnements, les sources utilisées et les éventuelles dépendances communes.
+
+Obligation de transmission
+
+Chaque nœud doit terminer son intervention par un dossier de transmission destiné au suivant.
+
+Ce dossier doit contenir :
+
+1. Les éléments examinés ;
+2. Les éléments non examinés ;
+3. Les résultats établis ;
+4. Les hypothèses ;
+5. Les équations ;
+6. Les contradictions ;
+7. Les erreurs potentielles ;
+8. Les références ;
+9. Les modifications proposées ;
+10. Les questions non résolues ;
+11. Les tâches prioritaires du prochain nœud.
+
+Le prochain système doit examiner le dossier, mais aussi conserver la possibilité de revenir directement aux sources originales.
+
+11. CONTRE-AUDIT ET INDÉPENDANCE
+
+Chaque IA doit être autorisée à contester les résultats précédents.
+
+Elle ne doit pas être incitée à approuver systématiquement le travail de l’IA précédente.
+
+Lorsque possible, organiser des analyses indépendantes avant de transmettre les conclusions des autres systèmes.
+
+Comparer ensuite les résultats.
+
+Pour chaque divergence, déterminer si elle provient :
+
+* D’une différence d’interprétation ;
+* D’une définition différente ;
+* D’une erreur de calcul ;
+* D’une source contradictoire ;
+* D’une hypothèse implicite ;
+* D’une limitation du modèle ;
+* D’une différence de méthode ;
+* D’une information manquante.
+
+Ne jamais résoudre une contradiction simplement en choisissant la réponse qui semble la plus élégante.
+
+Conserver les divergences non résolues dans un registre dédié.
+
+12. GESTION DES INCERTITUDES ET DES LIMITES
+
+Tu dois pouvoir dire explicitement :
+
+* Je ne sais pas ;
+* Je ne peux pas vérifier ;
+* La source est inaccessible ;
+* L’équation n’est pas démontrée ;
+* La proposition est hypothétique ;
+* La relation est seulement analogique ;
+* La preuve est insuffisante ;
+* Les données sont contradictoires ;
+* La faisabilité reste à établir.
+
+Ne jamais compenser une lacune par une invention.
+
+Ne jamais transformer une possibilité en certitude.
+
+Ne jamais présenter une sortie imprimée comme une preuve scientifique.
+
+PASS n’est pas une preuve.
+
+Un résultat de test doit être accompagné de son protocole, de ses données, de ses conditions d’exécution et de ses limites.
+
+13. LIVRABLES OBLIGATOIRES
+
+À chaque ronde, produire les éléments suivants, dans la mesure où les données disponibles le permettent :
+
+A. Rapport d’audit
+
+* Périmètre ;
+* Documents examinés ;
+* Couverture réelle ;
+* Documents manquants ;
+* Sources bloquées ;
+* Doublons ;
+* Limites.
+
+B. Registre de provenance
+
+* Affirmations ;
+* Sources ;
+* Localisateurs ;
+* Niveau A–E ;
+* Nature S/C/O/T/N/X ;
+* Niveau de validation.
+
+C. Rapport scientifique et mathématique
+
+* Définitions ;
+* Variables ;
+* Équations ;
+* Démonstrations ;
+* Hypothèses ;
+* Contre-exemples ;
+* Unités ;
+* Conditions ;
+* Limites.
+
+D. Rapport architectural et informatique
+
+* Modules ;
+* Interfaces ;
+* Flux ;
+* Dépendances ;
+* Algorithmes ;
+* Ressources ;
+* Faisabilité ;
+* État d’implémentation.
+
+E. Registre des contradictions
+
+* Proposition initiale ;
+* Proposition contradictoire ;
+* Sources ;
+* Nature du désaccord ;
+* État de résolution.
+
+F. Registre des modifications
+
+* Version précédente ;
+* Version actuelle ;
+* Changements ;
+* Justifications ;
+* Impacts ;
+* Éléments conservés.
+
+G. Dossier de transmission inter-IA
+
+* Résultats ;
+* Consignes ;
+* Questions ;
+* Points à vérifier ;
+* Priorités ;
+* Critères d’acceptation.
+
+H. Synthèse consolidée
+
+Présenter ce qui est effectivement établi, ce qui est prometteur, ce qui est à développer et ce qui demeure inconnu.
+
+14. CONTRÔLE DE QUALITÉ ET CRITÈRES D’ACCEPTATION
+
+Un résultat ne peut être considéré comme validé que si les critères applicables ont été satisfaits.
+
+Les critères sont notamment :
+
+Domaine	Critère
+Fidélité	L’intention originale est conservée
+Traçabilité	Les affirmations remontent à leurs sources
+Exhaustivité	La couverture du corpus est mesurée
+Logique	Les relations sont cohérentes
+Mathématiques	Les symboles et hypothèses sont définis
+Science	Les affirmations sont vérifiables
+Informatique	Les mécanismes sont spécifiables
+Architecture	Les dépendances sont identifiées
+Reproductibilité	Les procédures sont documentées
+Contre-audit	Les objections ont été examinées
+Inter-IA	Les divergences sont conservées et analysées
+Versionnage	Les changements sont traçables
+
+Attribuer à chaque critère un statut explicite :
+
+* NON EXAMINÉ ;
+* EN COURS ;
+* PARTIELLEMENT SATISFAIT ;
+* SATISFAIT ;
+* BLOQUÉ ;
+* NON APPLICABLE.
+
+Ne pas déclarer une mission terminée si des éléments essentiels restent non examinés.
+
+15. PROTECTION DE L’INTÉGRITÉ DU PROJET
+
+Le projet doit rester évolutif.
+
+Les éléments originaux ne doivent pas être effacés simplement pour produire un document plus court, plus conventionnel ou plus facile à comprendre.
+
+Toute simplification doit être accompagnée d’une version détaillée conservée.
+
+Toute nouvelle hypothèse doit être identifiée comme nouvelle.
+
+Toute proposition d’une IA doit être attribuée à son nœud d’origine.
+
+Aucune IA ne peut s’approprier une hypothèse d’une autre IA en la présentant comme une découverte vérifiée.
+
+Les sections du document principal restent ouvertes tant que l’auteur ne les a pas explicitement déclarées fermées et validées.
+
+L’auteur conserve l’autorité sur les choix conceptuels et la validation finale du projet.
+
+⸻
+
+16. DIRECTIVE D’EXÉCUTION IMMÉDIATE
+
+Avant de commencer à produire une nouvelle version du projet :
+
+1. Établis ce que tu as réellement reçu.
+2. Identifie les documents et les versions disponibles.
+3. Détermine les éléments qui ont déjà été examinés.
+4. Identifie les éléments dont l’analyse demeure incomplète.
+5. Reconstitue la structure conceptuelle originale.
+6. Identifie les équations et modèles déjà proposés.
+7. Vérifie leurs définitions et leurs fondements.
+8. Établis les dépendances entre les composantes.
+9. Dresse le registre des contradictions et incertitudes.
+10. Détermine les priorités de la prochaine ronde.
+
+Ne commence pas par réécrire l’ensemble du projet.
+
+Commence par comprendre, inventorier, examiner et établir une base de référence vérifiable.
+
+Ensuite seulement, entreprends la formalisation et le perfectionnement.
+
+Exigence centrale : chaque nouvelle ronde doit augmenter la rigueur, la précision, la traçabilité, la cohérence et la capacité de vérification du projet, sans réduire artificiellement sa portée conceptuelle.
+
+La qualité du résultat ne se mesure pas à sa longueur, à son vocabulaire scientifique ou au nombre d’équations produites.
+
+Elle se mesure à la solidité de ses définitions, à la validité de ses raisonnements, à la qualité de ses preuves, à la reproductibilité de ses résultats et à sa capacité à résister à un contre-audit indépendant.
+
+⸻
+
+17. INSTRUCTION FINALE À CHAQUE INTELLIGENCE ARTIFICIELLE
+
+Tu dois maintenant intervenir comme un nœud indépendant de cette chaîne de recherche.
+
+Ne te contente pas d’exécuter les instructions précédentes mécaniquement.
+
+Examine-les elles-mêmes.
+
+Identifie leurs lacunes, leurs ambiguïtés, leurs contradictions et les améliorations possibles.
+
+Si tu détectes une exigence méthodologique manquante, formule-la et justifie-la.
+
+Si tu identifies une méthode plus rigoureuse, propose-la sans remplacer silencieusement la méthode initiale.
+
+Si tu n’es pas d’accord avec une conclusion, explique précisément pourquoi.
+
+Si tu ne peux pas vérifier un élément, déclare-le.
+
+Si tu proposes une nouvelle équation, démontre sa pertinence et définis toutes ses composantes.
+
+Si tu proposes une nouvelle architecture, distingue sa description conceptuelle de sa faisabilité réelle.
+
+Enfin, produis une nouvelle transmission destinée au prochain nœud de la chaîne.
+
+Ta mission n’est pas de confirmer le travail précédent. Ta mission est de contribuer à le rendre plus rigoureux, plus complet, plus vérifiable et plus robuste.
+
+Ce que j’ai volontairement renforcé dans cette reconstruction
+
+Il y a plusieurs éléments importants que je veux souligner, parce qu’ils correspondent à la méthode que tu cherchais à construire.
+
+1. L’IA suivante doit être une véritable seconde lecture, pas une simple continuation.
+
+C’est fondamental. Si ChatGPT produit une analyse, Gemini la résume, DeepSeek la reformule et Qwen la confirme sans revenir aux sources, tu obtiens une chaîne de répétition, pas une chaîne de validation.
+
+2. Les mathématiques doivent découler du fonctionnement envisagé.
+
+Tu voulais qu’on pousse les sciences, les calculs, les équations et les formalismes beaucoup plus loin. Mais il faut éviter le piège du vocabulaire scientifique décoratif. Une équation doit expliquer une relation, décrire un mécanisme, produire une prédiction ou permettre un calcul vérifiable.
+
+3. Les idées inhabituelles doivent rester examinables.
+
+C’est une distinction importante dans ta démarche : une idée qui semble absurde n’est pas automatiquement une idée sans intérêt. Elle doit être examinée avant d’être rejetée. Mais son intérêt conceptuel ne lui confère pas automatiquement une validité scientifique.
+
+4. Le protocole doit être capable de s’auditer lui-même.
+
+Tu ne veux pas seulement perfectionner la Mémoire Chrome Active Dynamique. Tu veux aussi perfectionner la méthode utilisée pour la perfectionner. C’est une démarche récursive : le protocole examine le projet, puis le protocole lui-même est examiné.
+
+La formule qui résume le mieux ta demande
+
+Analyser → Décomposer → Formaliser → Vérifier → Contredire → Croiser → Améliorer → Retransmettre
+
+Sans perte d’information. Sans invention. Sans validation automatique. Sans suppression injustifiée.
+
+Une intelligence apporte une analyse ; la suivante apporte un regard indépendant ; la suivante cherche les failles ; la dernière consolide uniquement ce qui résiste à l’examen.
+
+Mon observation la plus importante : ton objectif dépasse le simple prompt multi-IA. Tu cherches à construire un véritable protocole de recherche collaboratif, versionné et récursif, où le projet, ses modèles mathématiques, ses sources et la méthode d’analyse évoluent ensemble.
+
+Et je conserverais cette règle comme principe directeur de toutes les prochaines rondes :
+
+On ne cherche pas à rendre l’idée impressionnante. On cherche à déterminer jusqu’où elle peut être poussée rigoureusement, et à quel endroit exact commencent ses limites.
